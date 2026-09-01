@@ -18,6 +18,8 @@
 - **Variant Calling & Anotación:** GATK HaplotypeCaller, bcftools, VCF, SnpEff.
 - **Expresión Diferencial & Pipelines:** RNA-seq, Salmon, DESeq2, Nextflow DSL2, Docker, Apptainer.
 - 📖 **[Glosario Maestro de Formatos & Herramientas](./GLOSARIO_FORMATOS_Y_HERRAMIENTAS.md)**
+- 🔬 **[Diccionario Maestro de NGS, CLI y Sutilezas Técnicas](./DICCIONARIO_NGS_CLI_Y_SUTILEZAS.md)**
+- 🏗️ **[Arquitectura de Entornos & Stack Global](./ARQUITECTURA_ENTORNOS_Y_STACK_GLOBAL.md)**
 - 🧬 **[Hoja de Ruta: ADN Personal & Motor Genotipo ↔ Fenotipo](./HOJA_DE_RUTA_ADN_PERSONAL_Y_MOTOR_BIOMARCADORES.md)**
 - 🏛️ **[Medicina de Precisión Integral, Redes Alostéricas & Awareness](./MEDICINA_DE_PRECISION_Y_REDES_BIOLOGICAS.md)**
 

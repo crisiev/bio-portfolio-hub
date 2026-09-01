@@ -52,6 +52,8 @@
 - [`06_Taller_MVP_Ideas_y_Sprints.md`](./01_Estrategia/06_Taller_MVP_Ideas_y_Sprints.md) — Mentalidad, ideas, arquitectura y sistema de sprints.
 - [`07_Mercado_Universitario_y_Precio.md`](./01_Estrategia/07_Mercado_Universitario_y_Precio.md) — Ideas por audiencia y filosofía de precio.
 - [`08_Expediente_BioSocial_y_Networking.md`](./01_Estrategia/08_Expediente_BioSocial_y_Networking.md) — Ecosistema social, Discords, campaña Reddit e inglés C1.
+- [`09_Guia_Contratacion_Internacional_Contractor_SRI_Deel.md`](./01_Estrategia/09_Guia_Contratacion_Internacional_Contractor_SRI_Deel.md) — Modalidades contractuales, facturación SRI y plataformas de pago.
+- [`10_Propuesta_Servidor_Universitario_y_Estrategia_Tesis.md`](./01_Estrategia/10_Propuesta_Servidor_Universitario_y_Estrategia_Tesis.md) — Propuesta técnico-financiera de servidor de cómputo local (IA + NGS), ROI académico y proyecto de titulación.
 
 ### 🎮 Pilar 2: [`02_Campana/`](./02_Campana/) (Sistema Gamificado Baseline)
 - [`01_La_Campana_Sistema_Gamificado.md`](./02_Campana/01_La_Campana_Sistema_Gamificado.md)
