@@ -666,14 +666,14 @@ Horas acumuladas: [actualizar aquí]
 
 ## 🟢 13. Estado Vivo
 
-| Campo | Valor |
+| **Campo** | **Valor** |
 |-------|-------|
 | **Rango actual** | **II (Domador de Secuencias) ⚔️** |
-| **XP actual** | **1050** (🏆 Rango I Completo + R2-XUB-001/002/003/006/007/008 cerrados) |
-| **Último ejercicio cerrado** | `R2-XUB-008` (SnpEff & SnpSift Anotación e Impacto Biológico) |
-| **Horas acumuladas** | **121.0 h** |
-| **Semana actual** | **Semana 8 Día 1 COMPLETADA AL 100%** ✅ |
-| **Próximo ejercicio** | `R2-XUB-009` (RNA-seq: Cuantificar expresión con Salmon, 5h) |
+| **XP actual** | **1100** (🏆 Rango I Completo + R2-XUB-001/002/003/006/007/008/009 cerrados) |
+| **Último ejercicio cerrado** | `R2-XUB-009` (RNA-seq: Cuantificar expresión con Salmon) |
+| **Horas acumuladas** | **126.0 h** |
+| **Semana actual** | **Semana 8 Día 2 COMPLETADA AL 100%** ✅ |
+| **Próximo ejercicio** | `R2-XUB-010` (DESeq2 expresión diferencial, inicio 5h - Día 3) |
 | **Sprint MVP actual** | Sprint 0 (Cerrado al 100% — `MVP-001` a `MVP-006` cerrados) |
 | **Vacantes aplicadas** | 0 (Apertura de canal de postulación activa) |
 
