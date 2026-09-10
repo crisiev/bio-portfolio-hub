@@ -63,4 +63,45 @@ p_volcano <- ggplot(df, aes(x = log2FoldChange, y = -log10(padj), color = Signif
 ggsave("data/processed/volcano_plot.png", p_volcano, width = 6, height = 4)
 cat("   -> Guardado: data/processed/volcano_plot.png\n")
 
+cat("8. Generando diagnostico de Dispersion (plotDispEsts)...\n")
+png("data/processed/dispersion_plot.png", width = 1800, height = 1500, res = 300)
+plotDispEsts(dds, main = "DESeq2 - Estimacion de Dispersion de E. coli")
+dev.off()
+cat("   -> Guardado: data/processed/dispersion_plot.png\n")
+
+cat("9. Generando MA-Plots comparativos (Crudo vs Shrunk)...\n")
+png("data/processed/ma_plots_comparison.png", width = 2400, height = 1200, res = 300)
+par(mfrow = c(1, 2))
+plotMA(res, ylim = c(-4, 4), main = "MA-Plot (Crudo - Sin Shrinkage)")
+plotMA(resLFC, ylim = c(-4, 4), main = "MA-Plot (Shrinkage Normal)")
+dev.off()
+cat("   -> Guardado: data/processed/ma_plots_comparison.png\n")
+
+cat("10. Generando Matriz de Distancia entre Muestras...\n")
+# Extraemos la matriz de datos estabilizados y transponemos (t) porque dist() calcula distancias entre filas
+sampleDists <- dist(t(assay(vsd)))
+sampleDistMatrix <- as.matrix(sampleDists)
+rownames(sampleDistMatrix) <- vsd$sample_id
+colnames(sampleDistMatrix) <- vsd$sample_id
+
+# Exportamos la matriz cuadrada para auditoría numérica
+write.csv(sampleDistMatrix, "data/processed/sample_distance_matrix.csv")
+cat("   -> Guardado: data/processed/sample_distance_matrix.csv\n")
+
+cat("11. Segregando Genes Significativos (Up / Down)...\n")
+# Filtramos primero los genes estadísticamente significativos (padj < 0.05 y no NA)
+sig_genes <- subset(df, !is.na(padj) & padj < 0.05)
+
+# Segregamos por magnitud de cambio biológico
+up_genes <- subset(sig_genes, log2FoldChange >= 1.0)
+down_genes <- subset(sig_genes, log2FoldChange <= -1.0)
+
+# Exportamos las listas limpias
+write.csv(up_genes, "data/processed/upregulated_genes.csv")
+write.csv(down_genes, "data/processed/downregulated_genes.csv")
+
+cat(paste0("   -> Genes evaluados: ", nrow(df), "\n"))
+cat(paste0("   -> Genes sobreexpresados (UP, LFC >= 1.0, padj < 0.05): ", nrow(up_genes), "\n"))
+cat(paste0("   -> Genes reprimidos (DOWN, LFC <= -1.0, padj < 0.05): ", nrow(down_genes), "\n"))
+
 cat("=== PIPELINE DESeq2 FINALIZADO CON EXITO ===\n")

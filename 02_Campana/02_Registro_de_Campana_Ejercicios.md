@@ -8,10 +8,10 @@
 | Campo | Valor |
 |---|---|
 | Rango actual | II — Domador de Secuencias ⚔️ |
-| XP actual | 900 |
-| Último ejercicio cerrado | `R2-XUB-005` — samtools sort, index, flagstat, idxstats y filtrado por banderas bitwise |
-| Próximo ejercicio | `R2-XUB-006` — Variant calling GATK HaplotypeCaller (Best Practices) |
-| Siguiente bloque | Semana 7 Día 1 |
+| XP actual | 1225 |
+| Último ejercicio cerrado | `R2-XUB-011` — MultiQC de todo el pipeline y auditoría como cliente |
+| Próximo ejercicio | `R2-BOSS-01` — ☠ Los Datos Malditos (debug bajo presión) |
+| Siguiente bloque | Semana 9 Día 2 |
 
 > El orden cronológico lo define el calendario del Plan Maestro, no la numeración del ticket. Por eso el primer ejercicio fue `R1-XUB-002`.
 
@@ -45,8 +45,12 @@
 | `R2-XUB-005` | 2026-08-12 | 50 | Indexación espacial `.bai`, inspección de cabeceras SAM/BAM (`@HD`, `@SQ`) y filtrado bitwise con `samtools view -F 4 -q 30` | El filtrado bitwise por banderas y MAPQ es el paso estandarizado para limpiar alineamientos antes del llamamiento de variantes y cuantificación |
 | `R2-XUB-006` | 2026-08-12 | 100 | Pipeline GATK Best Practices: `.dict` / `MarkDuplicates` / `HaplotypeCaller` (Modo gVCF) | El BAM clínico exige orden `SO:coordinate` y `@RG` obligatorios; GATK aborta si los metadatos o las carpetas de output no existen. |
 | `R2-XUB-007` | 2026-08-12 | 50 | Filtrado de VCF (Hard Filtering) y estadísticas bayesianas con `bcftools filter` | El `PERCENT_DUPLICATION` fue 0% por ser un dataset de prueba. La sintaxis de corte (QUAL < 30) elimina falsos positivos en variantes. |
+| `R2-XUB-008` | 2026-09-03 | 50 | Anotación biológica con SnpEff y filtrado SnpSift | La predicción de impacto HIGH/MODERATE contextualiza la relevancia funcional de mutaciones en genomas anotados. |
+| `R2-XUB-009` | 2026-09-04 | 50 | Cuantificación transcriptómica con Salmon (Piscem/SSHash) y colapso de abundancias | La cuantificación sin alineamiento reduce órdenes de magnitud el uso de memoria y tiempo en RNA-seq masivo. |
+| `R2-XUB-010` | 2026-09-08 | 50 | Expresión diferencial DESeq2, VST, PCA, Volcano Plot, Dispersión y MA-Plot | El modelo Binomial Negativo con encogimiento Bayesiano de LFC y dispersión evita falsos positivos por sobredispersión biológica. |
+| `R2-XUB-011` | 2026-09-08 | 25 | Agregación MultiQC multicapa y auditoría de métricas como cliente/auditor | La consolidación transversal de métricas detecta sesgos de biblioteca, tasas de mapeo y anomalías antes de emitir informes. |
 
-**XP total actual:** 1050  
-**Rango:** II — Domador de Secuencias (EN CURSO ⚔️)
+**XP total actual:** 1225  
+**Rango:** II — Domador de Secuencias (Puertas del Jefe de Rango ⚔️)
 
 Al cerrar cada ejercicio, actualiza esta fila, la sección **Estado Vivo** del Plan Maestro, la bitácora mensual y el commit quirúrgico correspondiente.
