@@ -33,6 +33,7 @@
 | **03 Taller de Producto Comercial** | **[`03_Taller_MVP/`](./03_Taller_MVP/)** |
 | **04 Registro Fechado de Práctica** | **[`04_Bitacora/`](./04_Bitacora/)** |
 | **05 Notas de Estudio por Dominio** | **[`05_Aprendizaje/`](./05_Aprendizaje/)** |
+| **Arquitectura Maestra de Puente (`laboratorio.bio` + Carrera)** | **[`plans/`](./plans/README.md)** ← suite de 7 planos + 18 prompts atomizados (Ontología, Contratos, Genómica, Servidor, Negocio y Ejecución) |
 
 [⬆️ Volver al inicio](#-tabla-de-contenidos)
 
@@ -95,7 +96,8 @@ empleoBio/
 ├── 02_Campana/               ← [PILAR 2] Documentos 01 al 04 (Sistema Gamificado Baseline)
 ├── 03_Taller_MVP/            ← [PILAR 3] Taller MVP (IDEAS, TABLERO, Modelo_de_Valor, Proyectos)
 ├── 04_Bitacora/              ← [PILAR 4] Registros Fechados & Certificación Git
-└── 05_Aprendizaje/           ← [PILAR 5] Notas de Estudio Escritas a Mano por Dominio
+├── 05_Aprendizaje/           ← [PILAR 5] Notas de Estudio Escritas a Mano por Dominio
+└── plans/                    ← Suite Arquitectónica de Convergencia (Puente empleoBio ↔ laboratorio.bio, ETL, Contratos, Servidor)
 ```
 
 [⬆️ Volver al inicio](#-tabla-de-contenidos)
@@ -105,12 +107,15 @@ empleoBio/
 ## ▶️ 4. Estado Actual y Próximo Paso
 
 > [!TIP]
-> **Rango Actual:** Rango I (Aprendiz de Terminal) · **XP:** 445 / 600 · **Semana 4 EN CURSO (Día 1 completado)** · **Siguiente Tarea:** `R1-BOSS-01` (Día 2: Redacción final de badges/docs + Cierre de Rango I con +250 XP).
+> **Rango Actual:** Rango II (Domador de Secuencias ⚔️) · **XP:** 1225 · **Horas:** 137.5 h · **Semana 9 (Día 1 completado)** · **Último ejercicio cerrado:** `R2-XUB-011` (MultiQC end-to-end, 2026-09-08) · **Siguiente Tarea:** `R2-BOSS-01` (☠ Los Datos Malditos — Día 2: debug bajo presión, 6 h).
+>
+> Fuente de verdad: [`PLAN_MAESTRO.md`](./PLAN_MAESTRO.md) § Estado Vivo + [`02_Campana/02_Registro_de_Campana_Ejercicios.md`](./02_Campana/02_Registro_de_Campana_Ejercicios.md).
 
 - **Proyecto P1 Destacado (`src/seq_stats`):** Toolkit modular en Python y CLI para cálculo de N50/L50, %GC, complemento reverso y distancia Hamming. Verificado con `pytest` (`4 passed in 0.36s`) y entorno reproducible `environment.yml`.
+- **Proyecto P2 en curso (Pipeline NGS):** FASTQ → variantes → expresión, ejecutado end-to-end sobre dataset de control de *E. coli*: fastp → STAR/BWA → samtools → GATK HaplotypeCaller → bcftools → SnpEff → Salmon → DESeq2 → MultiQC. Evidencia en `data/processed/` (`volcano_plot.png`, `pca_plot.png`, `differential_expression_results.csv`, `sample_distance_matrix.csv`) y `reports/multiqc_report.html`.
 - **Plan Maestro:** [`PLAN_MAESTRO.md`](./PLAN_MAESTRO.md) — **404.5 horas calendarizadas**, 56 ejercicios + 5 jefes en 25 semanas. Fuente de verdad operativa.
 - **Empleo:** Plan completo en [`01_Estrategia/`](./01_Estrategia/).
-- **Producto:** Estructura lista en [`03_Taller_MVP/`](./03_Taller_MVP/). MVP arranca en Semana 4 Día 3 con `MVP-001`.
+- **Producto:** [`03_Taller_MVP/`](./03_Taller_MVP/) — **Sprint 0 cerrado al 100%** (`MVP-001` a `MVP-006`, cierre 2026-08-12). Sprint 1 sin abrir; ver [`TABLERO.md`](./03_Taller_MVP/TABLERO.md).
 - **Infraestructura:** WSL2 + AlmaLinux-9 + Git SSH activo + repo `bio-portfolio-hub` en GitHub.
 
 [⬆️ Volver al inicio](#-tabla-de-contenidos)
