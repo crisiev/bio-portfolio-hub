@@ -7,11 +7,11 @@
 
 | Campo | Valor |
 |---|---|
-| Rango actual | II — Domador de Secuencias ⚔️ |
-| XP actual | 1225 |
-| Último ejercicio cerrado | `R2-XUB-011` — MultiQC de todo el pipeline y auditoría como cliente |
-| Próximo ejercicio | `R2-BOSS-01` — ☠ Los Datos Malditos (debug bajo presión) |
-| Siguiente bloque | Semana 9 Día 2 |
+| Rango actual | III — Arquitecto de Flujos 🛡️ *(Rango II Completo ✅)* |
+| XP actual | 1500 |
+| Último ejercicio cerrado | `R2-BOSS-01` — ☠ Los Datos Malditos (Jefe Rango II derrotado) |
+| Próximo ejercicio | `R3-XUB-001` — Primer pipeline Nextflow DSL2 |
+| Siguiente bloque | Semana 10 Día 1 (tras 1h de `nf-core` Slack) |
 
 > El orden cronológico lo define el calendario del Plan Maestro, no la numeración del ticket. Por eso el primer ejercicio fue `R1-XUB-002`.
 
@@ -49,8 +49,9 @@
 | `R2-XUB-009` | 2026-09-04 | 50 | Cuantificación transcriptómica con Salmon (Piscem/SSHash) y colapso de abundancias | La cuantificación sin alineamiento reduce órdenes de magnitud el uso de memoria y tiempo en RNA-seq masivo. |
 | `R2-XUB-010` | 2026-09-08 | 50 | Expresión diferencial DESeq2, VST, PCA, Volcano Plot, Dispersión y MA-Plot | El modelo Binomial Negativo con encogimiento Bayesiano de LFC y dispersión evita falsos positivos por sobredispersión biológica. |
 | `R2-XUB-011` | 2026-09-08 | 25 | Agregación MultiQC multicapa y auditoría de métricas como cliente/auditor | La consolidación transversal de métricas detecta sesgos de biblioteca, tasas de mapeo y anomalías antes de emitir informes. |
+| `R2-BOSS-01` | 2026-12-03 | 275 | ☠ Los Datos Malditos: rescate FASTQ (`awk`), `samtools -S`, `AddOrReplaceReadGroups`, `HaplotypeCaller`, `bcftools` (`INFO/DP`) y RCA | El 40% del trabajo real es depurar datos rotos sin congelarse; validar integridad y cabeceras antes de lanzar pipelines pesados. |
 
-**XP total actual:** 1225  
-**Rango:** II — Domador de Secuencias (Puertas del Jefe de Rango ⚔️)
+**XP total actual:** 1500  
+**Rango:** III — Arquitecto de Flujos 🛡️ (Rango II Completo ✅)
 
 Al cerrar cada ejercicio, actualiza esta fila, la sección **Estado Vivo** del Plan Maestro, la bitácora mensual y el commit quirúrgico correspondiente.

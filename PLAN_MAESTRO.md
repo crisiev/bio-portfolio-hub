@@ -668,12 +668,12 @@ Horas acumuladas: [actualizar aquí]
 
 | **Campo** | **Valor** |
 |-------|-------|
-| **Rango actual** | **II (Domador de Secuencias) ⚔️** |
-| **XP actual** | **1225** (🏆 Rango I Completo + R2-XUB-001..011 cerrados) |
-| **Último ejercicio cerrado** | `R2-XUB-011` (MultiQC de todo el pipeline y auditoría como cliente) |
-| **Horas acumuladas** | **137.5 h** |
-| **Semana actual** | **Semana 9 Día 1 COMPLETADO (6.5h / 19.5h)** ✅ |
-| **Próximo ejercicio** | `R2-BOSS-01` (☠ Los Datos Malditos — Día 2: debug bajo presión, 6h) |
+| **Rango actual** | **III (Arquitecto de Flujos) 🛡️** *(Rango II Completo ✅)* |
+| **XP actual** | **1500** (🏆 Rango I + Rango II Completos) |
+| **Último ejercicio cerrado** | `R2-BOSS-01` (☠ Los Datos Malditos — Jefe Rango II derrotado) |
+| **Horas acumuladas** | **149.5 h** |
+| **Semana actual** | **Semana 9 casi cerrada (18.5h / 19.5h)** — falta 1h `nf-core` Slack |
+| **Próximo ejercicio** | Unirse a `nf-core` Slack (1h) → `R3-XUB-001` (Primer Nextflow DSL2) |
 | **Sprint MVP actual** | Sprint 0 (Cerrado al 100% — `MVP-001` a `MVP-006` cerrados) |
 | **Vacantes aplicadas** | 0 (Apertura de canal de postulación activa) |
 
