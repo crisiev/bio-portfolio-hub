@@ -96,7 +96,7 @@ Este plan parte de evidencia medida directamente en disco, no de suposiciones:
 
 | Dimensión | Estado real medido | Fuente verificada |
 |---|---|---|
-| **Progreso `empleoBio`** | **Rango II (Semana 9 Día 1)** · 1225 XP · 137.5 h · P1 (`seq_stats`) cerrado · P2 NGS completado en *E. coli* · Siguiente hito: **`R2-BOSS-01`**. | [`../PLAN_MAESTRO.md`](../PLAN_MAESTRO.md) |
+| **Progreso `empleoBio`** | **Rango III (inicio Semana 10)** · 1500 XP · 149.5 h · P1 (`seq_stats`) cerrado · P2 NGS + **`R2-BOSS-01` derrotado ✅ (2026-12-03)** · Siguiente hito: **`nf-core` Slack + `R3-XUB-001`**. | [`../PLAN_MAESTRO.md`](../PLAN_MAESTRO.md) |
 | **Catálogo Nutracéutico (`bull.tech`)** | **369 moléculas** en `nutraceuticals_unified.json` (340 públicas) + SkinTech (79 SKUs) + AeroTech (45 SKUs) + `clinical_rules.json` (1,194 reglas). | `bull.tech/CLAUDE.md`, `SOURCES_OF_TRUTH.md` |
 | **Fármacos de Referencia (`bull.tech`)** | **47 clases farmacológicas** en `drug_reference.json` (`offering_class="reference"`) + primer ETL real contra `RxNorm` + `CIMA (AEMPS)` + `ATC` en `tools/farmacos_es_en/construir.py`. | `bull.tech/backend/app/data/seed/drug_reference.json` |
 | **Grafo Génico y `GenoTech`** | **1,210 nodos** en `gene_graph.json` (`gene_targets`, `cyp450_profile`, `transporter_interactions`, `enzymatic_pathways`) + vertical educativa sellada (`J7`) sin interpretación de pacientes. | `bull.tech/backend/app/ai/gene_graph.py`, `genotech_codex_service.py` |

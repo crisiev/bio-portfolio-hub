@@ -40,7 +40,7 @@ La solución profesional adoptada consiste en **4 entornos atómicos especializa
 - **Runtimes:** Python 3.11, OpenJDK 17 (`17.0.18`).
 - **Paquetes Core:**
   - *Calidad & Trimming:* `fastqc`, `fastp`, `trimmomatic`, `multiqc`.
-  - *Alineamiento & Formatos:* `bwa`, `star`, `samtools`, `bcftools`.
+  - *Alineamiento & Formatos:* `bwa=0.7.19`, `star=2.7.10b`, `samtools>=1.19` *(⚠️ pendiente actualizar desde `0.1.19` en WSL para compatibilidad con contenedores Nextflow)*, `bcftools=1.24`.
   - *Variant Calling & Anotación:* `gatk4` (4.6.x), `snpeff=5.2`, `snpsift=5.2`.
   - *Cuantificación RNA-seq:* `salmon`.
   - *Scripting & Datos:* `biopython`, `pandas`, `numpy`, `scipy`, `matplotlib`, `seaborn`, `scikit-learn`.
@@ -60,10 +60,11 @@ La solución profesional adoptada consiste en **4 entornos atómicos especializa
   - *Single-Cell Core:* `scanpy`, `anndata`, `scvi-tools`, `leidenalg`.
 
 ### 4. `nf-env` (Orquestador de Producción)
-- **Propósito:** Orquestación y ejecución de flujos de trabajo reproducibles en HPC/Cloud. No contiene herramientas de análisis directo; lanza cada proceso en contenedores Docker/Apptainer o micro-entornos.
-- **Runtimes:** OpenJDK / POSIX Shell.
-- **Paquetes Core:**
-  - *Pipelines:* `nextflow`, `nf-core`.
+- **Propósito:** Orquestación y ejecución de flujos de trabajo reproducibles en HPC/Cloud. No contiene herramientas de análisis directo (salvo utilidades de validación/cobertura en pruebas locales); lanza cada proceso en contenedores Docker/Apptainer o micro-entornos.
+- **Runtimes:** OpenJDK `25.0.2` (medido en WSL).
+- **Paquetes Core (verificados en WSL + [`envs/nf-env.yml`](../../envs/nf-env.yml)):**
+  - *Pipelines & QA:* `nextflow=26.04.6`, `nf-core=4.1.0`, `nf-test=0.9.5`, `mosdepth>=0.3.8` (QC de cobertura clínica para Rango III).
+  - *Nota de infraestructura (Semana 11):* Falta habilitar integración de Docker Desktop con WSL2 (`docker`) e instalar `apptainer` en AlmaLinux-9.
 
 ---
 

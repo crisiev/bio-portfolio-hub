@@ -421,7 +421,13 @@ Corre en paralelo desde la Semana 4. El calendario de 25 semanas incluye únicam
 |-----|-----------|-------|-----------|
 | **Día 1** | R3-XUB-001 (Primer Nextflow DSL2, 5.5h) | **5.5 h** | 156 h |
 | **Día 2** | R3-XUB-002 (Canales Nextflow, 6h) | **6 h** | 162 h |
-| **Día 3** | R3-XUB-002 (completar, 2h) + **MVP-006** (frontend MVP, 3h) | **5 h** | 167 h |
+| **Día 3** | R3-XUB-002 (completar, 2h) + **MVP-006** (frontend interactivo conectado a FastAPI, 3h) | **5 h** | 167 h |
+
+> [!NOTE]
+> **Calibración biológica y estándar de producción del Rango III (Medicina Personalizada):**
+> - **Semana 10 (`R3-XUB-001`, `R3-XUB-002`):** Usar el dataset ligero de *E. coli* (`NC_000913.3`) para dominar la mecánica de Nextflow DSL2 sin fricción de I/O (recordando que las bacterias son haploides, `--sample-ploidy 1` en variant calling).
+> - **Estándar `nf-core` en Rango III (Semanas 10–14):** Adoptar **samplesheet CSV** como entrada de muestras, emitir `versions.yml` por proceso y validar el CI de `ngs-nextflow` con **`nf-test`** + **`nf-core lint`** (ya preinstalados en `nf-env` de WSL).
+> - **Puente a Medicina Personalizada (`plans/06` — `biocore-pgx`):** A partir de las Semanas 11–13, añadir un perfil `-profile test_human` sobre un subconjunto de **`GIAB HG002 / NA12878`** (`GRCh38`) incorporando **`mosdepth`** (QC de cobertura clínica ≥30×), **`bcftools norm`** (normalización de indels/multialélicos), **`PharmCAT`** (con nota/rama `Cyrius` para `CYP2D6`) y anotación contra **`ClinVar`**, demostrando genotipado diploide real (`0/0`, `0/1`, `1/1`) y concordancia **`GeT-RM`**.
 
 #### Semana 11 — Config, Docker & Apptainer (17.5 h)
 
@@ -453,10 +459,10 @@ Corre en paralelo desde la Semana 4. El calendario de 25 semanas incluye únicam
 |-----|-----------|-------|-----------|
 | **Día 1** | R3-ROCKY-04 (completar, 2.5h) + R3-BOSS-01 (☠ El Cliente que Cambia de Idea, 4h) | **6.5 h** | 227 h |
 | **Día 2** | R3-BOSS-01 (completar y solucionar refactor, 6h) | **6 h** | 233 h |
-| **Día 3** | **MVP-009** (deploy cloud MVP, 2h) + **MVP-010** (landing page, 2h) + **MVP-011** (entrevistar 3 usuarios, 0h) | **4 h** | 237 h |
+| **Día 3** | **MVP-009** (deploy cloud MVP, 2h) + **MVP-010** (refinar landing page, 2h) + **MVP-011** (seguimiento con 3 usuarios sobre URL viva — validación inicial ya cerrada 2026-08-12, 0h) | **4 h** | 237 h |
 | **✅ RANGO III COMPLETO** · **🏆 Jefe R3 derrotado** · **MVP Sprint 1 cerrado ✅** |
 
-> **Entregable al cerrar Semana 14:** Repo `ngs-nextflow` con CI/CD verde + PR enviado/aceptado en `nf-core` + MVP desplegado. **Candidato SERIO para posiciones internacionales ($2,000–$2,500/mes).**
+> **Entregable al cerrar Semana 14:** Repo `ngs-nextflow` (con rama/perfil humano `HG002` + `nf-test` + `nf-core lint` verde en CI/CD) + PR enviado/aceptado en `nf-core` + MVP desplegado. Ver arquitectura puente en [`plans/06_Plan_de_Accion_Maestria_y_Empleabilidad.md`](./plans/06_Plan_de_Accion_Maestria_y_Empleabilidad.md). **Candidato SERIO para posiciones internacionales ($2,000–$2,500/mes).**
 
 ---
 
@@ -494,6 +500,8 @@ Corre en paralelo desde la Semana 4. El calendario de 25 semanas incluye únicam
 | **Día 2** | R4-CLOUD-01 (completar, 5h) + R4-CLOUD-02 (Benchmark AWS Batch inicio, 1h) | **6 h** | 298.5 h |
 | **Día 3** | R4-CLOUD-02 (completar benchmark costo/tiempo, 6h) | **6 h** | 304.5 h |
 
+> **Prioridad Rango IV:** `R4-AWS-001/002` (S3 + IAM + AWS Batch) tienen prioridad absoluta sobre `R4-CLOUD-01` (Seqera Platform UI), cuya cuota gratuita limita ejecuciones reales; enfoca el peso en logs/trazas nativas de Nextflow y control de costos Spot en AWS.
+
 #### Semana 19 — Boss Fight R4: El Despliegue Cloud & Single-Cell (10 h)
 
 | Día | Ejercicios | Horas | Acumulado |
@@ -529,6 +537,8 @@ Corre en paralelo desde la Semana 4. El calendario de 25 semanas incluye únicam
 | **Día 1** | R5-ALL-003 (ML aplicado scikit-learn selección biomarcadores, 6h) | **6 h** | 356.5 h |
 | **Día 2** | R5-ALL-003 (completar, 4h) + R5-ALL-004 (Validación ROC/AUC sin leakage, 2h) | **6 h** | 362.5 h |
 | **Día 3** | R5-ALL-004 (completar validación, 7h) | **7 h** | 369.5 h |
+
+> **Prioridad Rango V:** Mantener `R5-ALL-003/004` (`scikit-learn`) como un baseline tabular limpio sin data leakage (evitar sobreingeniería ML por encima de Nextflow, `biocore-etl`/`cds` y AWS Batch).
 
 #### Semana 23 — Deploy AWS, Documentación & Pitch (16 h)
 
@@ -674,7 +684,7 @@ Horas acumuladas: [actualizar aquí]
 | **Horas acumuladas** | **149.5 h** |
 | **Semana actual** | **Semana 9 casi cerrada (18.5h / 19.5h)** — falta 1h `nf-core` Slack |
 | **Próximo ejercicio** | Unirse a `nf-core` Slack (1h) → `R3-XUB-001` (Primer Nextflow DSL2) |
-| **Sprint MVP actual** | Sprint 0 (Cerrado al 100% — `MVP-001` a `MVP-006` cerrados) |
+| **Sprint MVP actual** | Sprint 0 cerrado (`MVP-001`..`MVP-005` + `MVP-011` temprana) → En puerta: Sprint 1 (`MVP-006` en Sem. 10 Día 3) |
 | **Vacantes aplicadas** | 0 (Apertura de canal de postulación activa) |
 
 ---

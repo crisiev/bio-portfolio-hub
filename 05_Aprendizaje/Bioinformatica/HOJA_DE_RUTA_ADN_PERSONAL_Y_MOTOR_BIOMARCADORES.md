@@ -4,6 +4,9 @@
 > **Documento de Visión y Arquitectura Integrada (Genotipo + Fenotipo).**
 > Define la hoja de ruta para personalizar el plan de estudios con tus propios datos genéticos, la lista de pendientes para adquirir/practicar, y el **Puente Arquitectónico** que conecta el Variant Calling de ADN con tu motor de recomendación de biomarcadores para laboratorios clínicos y el ecosistema universitario.
 
+> [!WARNING]
+> **Actualización 2026 (Auditoría Anti-Humo):** Las secciones de proveedores comerciales (`23andMe`, `Nebula`, `Dante Labs`) y el uso clínico de `Boltz-2`/`DiffDock` fueron actualizadas y corregidas en [`../../plans/04_Genomica_Personal_Benchmarks_y_Vanguardias.md`](../../plans/04_Genomica_Personal_Benchmarks_y_Vanguardias.md) §2 y §4. Usa ese documento como fuente vigente para secuenciación `30x WGS` y el banco gratuito de 4 Pacientes Benchmark (`GIAB/GeT-RM`, `PGP`, `1000G PEL/CLM/MXL`, `Gemelo Digital`).
+
 ---
 
 ## 📑 Tabla de Contenidos

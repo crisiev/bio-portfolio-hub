@@ -86,7 +86,8 @@ empleoBio/
 ├── .gitignore                ← reglas de exclusión de datos pesados (FASTQ, BAM, VCF)
 ├── .gitattributes            ← normalización de saltos de línea LF (Linux/WSL)
 │
-├── .github/                  ← plantillas profesionales de Pull Request e Issues
+├── .github/                  ← plantillas profesionales de Pull Request, Issues y CI
+├── envs/                     ← especificaciones Conda/Mamba modulares (`nf-env`, `r-bioinfo`)
 ├── data/                     ← gestión de datasets (raw, processed, reference)
 ├── scripts/                  ← utilidades y automatización
 ├── scratch/                  ← borradores y experimentos aislados
@@ -107,15 +108,15 @@ empleoBio/
 ## ▶️ 4. Estado Actual y Próximo Paso
 
 > [!TIP]
-> **Rango Actual:** Rango II (Domador de Secuencias ⚔️) · **XP:** 1225 · **Horas:** 137.5 h · **Semana 9 (Día 1 completado)** · **Último ejercicio cerrado:** `R2-XUB-011` (MultiQC end-to-end, 2026-09-08) · **Siguiente Tarea:** `R2-BOSS-01` (☠ Los Datos Malditos — Día 2: debug bajo presión, 6 h).
+> **Rango Actual:** Rango III (Arquitecto de Flujos 🛡️ — Rango II Completo ✅) · **XP:** 1500 · **Horas:** 149.5 h · **Último ejercicio cerrado:** `R2-BOSS-01` (☠ Los Datos Malditos, 2026-12-03) · **Siguiente Tarea:** Unirse a `nf-core` Slack (1 h) → Semana 10 Día 1 (`R3-XUB-001`, primer pipeline Nextflow DSL2).
 >
-> Fuente de verdad: [`PLAN_MAESTRO.md`](./PLAN_MAESTRO.md) § Estado Vivo + [`02_Campana/02_Registro_de_Campana_Ejercicios.md`](./02_Campana/02_Registro_de_Campana_Ejercicios.md).
+> Fuente de verdad: [`PLAN_MAESTRO.md`](./PLAN_MAESTRO.md) § Estado Vivo + [`02_Campana/02_Registro_de_Campana_Ejercicios.md`](./02_Campana/02_Registro_de_Campana_Ejercicios.md) + Puente arquitectónico [`plans/`](./plans/README.md).
 
-- **Proyecto P1 Destacado (`src/seq_stats`):** Toolkit modular en Python y CLI para cálculo de N50/L50, %GC, complemento reverso y distancia Hamming. Verificado con `pytest` (`4 passed in 0.36s`) y entorno reproducible `environment.yml`.
-- **Proyecto P2 en curso (Pipeline NGS):** FASTQ → variantes → expresión, ejecutado end-to-end sobre dataset de control de *E. coli*: fastp → STAR/BWA → samtools → GATK HaplotypeCaller → bcftools → SnpEff → Salmon → DESeq2 → MultiQC. Evidencia en `data/processed/` (`volcano_plot.png`, `pca_plot.png`, `differential_expression_results.csv`, `sample_distance_matrix.csv`) y `reports/multiqc_report.html`.
+- **Proyecto P1 Destacado (`src/seq_stats`):** Toolkit modular en Python y CLI para cálculo de N50/L50, %GC, complemento reverso y distancia Hamming. Verificado con `pytest` (`4 passed`) y entorno reproducible [`environment.yml`](./environment.yml).
+- **Proyecto P2 (Pipeline NGS):** FASTQ → variantes → expresión, ejecutado end-to-end sobre dataset de control de *E. coli* + triage forense `R2-BOSS-01`: fastp → STAR/BWA → samtools → GATK HaplotypeCaller → bcftools → SnpEff → Salmon → DESeq2 → MultiQC. Evidencia en `data/processed/` y [`reports/RCA_R2_BOSS_01.md`](./reports/RCA_R2_BOSS_01.md).
 - **Plan Maestro:** [`PLAN_MAESTRO.md`](./PLAN_MAESTRO.md) — **404.5 horas calendarizadas**, 56 ejercicios + 5 jefes en 25 semanas. Fuente de verdad operativa.
-- **Empleo:** Plan completo en [`01_Estrategia/`](./01_Estrategia/).
-- **Producto:** [`03_Taller_MVP/`](./03_Taller_MVP/) — **Sprint 0 cerrado al 100%** (`MVP-001` a `MVP-006`, cierre 2026-08-12). Sprint 1 sin abrir; ver [`TABLERO.md`](./03_Taller_MVP/TABLERO.md).
+- **Empleo & Puente Clínico:** Estrategia en [`01_Estrategia/`](./01_Estrategia/) y convergencia `biocore-pgx`/`etl`/`cds` en [`plans/`](./plans/README.md).
+- **Producto:** [`03_Taller_MVP/`](./03_Taller_MVP/) — **Sprint 0 cerrado** (`MVP-001`..`MVP-005` + `MVP-011` temprana, 2026-08-12). Entrando a **Sprint 1** (`MVP-006` frontend interactivo en Semana 10 Día 3); ver [`TABLERO.md`](./03_Taller_MVP/TABLERO.md).
 - **Infraestructura:** WSL2 + AlmaLinux-9 + Git SSH activo + repo `bio-portfolio-hub` en GitHub.
 
 [⬆️ Volver al inicio](#-tabla-de-contenidos)

@@ -20,8 +20,8 @@
 | Rango | Unidades | XP al cerrar | Estado |
 |---|---:|---:|---|
 | I — Aprendiz de Terminal | 15 ejercicios + 1 jefe | 600 | **COMPLETO (600 / 600 XP)** ✅ |
-| II — Domador de Secuencias | 11 ejercicios + 1 jefe | 650 | En curso (300 / 650 XP) |
-| III — Arquitecto de Flujos | 11 ejercicios + 1 jefe | 825 | Bloqueado hasta Rango II |
+| II — Domador de Secuencias | 11 ejercicios + 1 jefe | 650 | **COMPLETO (650 / 650 XP)** ✅ |
+| III — Arquitecto de Flujos | 11 ejercicios + 1 jefe | 825 | En curso (0 / 825 XP) |
 | IV — Guardián Cloud & Single-Cell Genomics | 10 ejercicios + 1 jefe | 875 | Bloqueado hasta Rango III |
 | V — Cazador Multi-Ómico & El Dragón | 10 ejercicios + 1 jefe | 900 | Bloqueado hasta Rango IV |
 | **Total** | **57 ejercicios + 5 jefes** | **3,850** | — |

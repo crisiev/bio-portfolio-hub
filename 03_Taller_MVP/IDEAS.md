@@ -70,8 +70,8 @@
 
 ## 🔗 Combos (Cómo se fusionan las anclas en "Suites")
 
-- **Suite de Tesis:** `01` + `04` + `15` → El producto más grande del campus.
-- **Lab Suite (Bio):** `02` + `08` + `14` → Para tu facultad; el más "portafolio de bioinformática".
-- **Suite de Enfermería:** `05` + `07` + `10` → Aprovecha la fortaleza de tu universidad.
+- **Suite de Tesis:** `IDEA-01` + `IDEA-04` → El producto más grande del campus (estadística + formato académico).
+- **Lab Suite (Bio):** `IDEA-02` + `IDEA-08` + `IDEA-09` → Para tu facultad; el más fuerte para portafolio de bioinformática.
+- **Suite Clínica / Salud:** `IDEA-05` + `IDEA-07` + `IDEA-10` → Aprovecha la fortaleza de salud y tu ecosistema `Bull.Tech`.
 
 [⬆️ Volver al inicio](#-tabla-de-contenidos)

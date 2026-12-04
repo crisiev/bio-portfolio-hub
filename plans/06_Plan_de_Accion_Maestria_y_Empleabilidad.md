@@ -18,7 +18,7 @@
 
 ## 📍 1. Dónde Estás Hoy vs. Hacia Dónde Vas (Mapa de Convergencia)
 
-- **Punto de partida medido (2026-11-18):** Rango II (`Domador de Secuencias`), 1225 XP, 137.5 h acumuladas, `seq_stats` (P1) cerrado, pipeline NGS completado en *E. coli* (`R2-XUB-001`..`011`), siguiente unidad: **`R2-BOSS-01` (☠ Los Datos Malditos)**. En paralelo, `bull.tech` (`laboratorio.bio`) tiene su versión comercial v1 madura y sellada (`BETA-0..6`, `G1..G12`, `V0..V8`).
+- **Punto de partida medido (actualizado 2026-12-04):** Rango III (`Arquitecto de Flujos`), **1500 XP**, **149.5 h acumuladas**, `seq_stats` (P1) cerrado, pipeline NGS completado en *E. coli* + **`R2-BOSS-01` derrotado ✅ (2026-12-03)**; siguiente unidad: `nf-core` Slack (1h) → **`R3-XUB-001` (Primer Nextflow DSL2)**. En paralelo, `bull.tech` (`laboratorio.bio`) tiene su versión comercial v1 madura y sellada (`BETA-0..6`, `G1..G12`, `V0..V8`).
 - **Doble horizonte simultáneo (sin que uno destruya al otro):**
   1. **Horizonte Corto (Meses 1–4 — Liquidez y Credenciales):** Cerrar `Rango II` + `Rango III` (`Nextflow + Docker + CI/CD + PharmCAT` validado contra `GIAB/GeT-RM`) + abrir postulaciones activas a puestos remotos de **Bioinformático Junior / Bioinformatics Software Engineer** (USD 2,000–3,500/mes) mientras construyes `biocore-etl`.
   2. **Horizonte Medio-Largo (Meses 5–15 — Perfil Mid/Senior Híbrido + Ecosistema `laboratorio.bio`):** Dominar `Cloud AWS + scRNA-seq + R/Bioconductor + Ontologías Clínicas (LOINC/RxNorm/FHIR/ChEMBL/CPIC) + Servidor Rocky Linux`, aspirando a roles de **Clinical Bioinformatics / Pharmacogenomics / Biomedical Data Engineer** (USD 4,000–8,000+/mes camino a USD 10k+) y desplegando tu **Nodo Puente de Gremios** + tu propio análisis `30x WGS`.
@@ -137,7 +137,7 @@ Aplica la regla **70 / 20 / 10** sobre tus ~15–18 horas semanales productivas 
 
 Usa esta lista como tablero de control trimestral (sin marcar nada sin evidencia observable en Git o logs):
 
-- [ ] **Hito 0 (`empleoBio` Rango II):** `R2-BOSS-01` completado y registrado en [`../PLAN_MAESTRO.md`](../PLAN_MAESTRO.md).
+- [x] **Hito 0 (`empleoBio` Rango II):** `R2-BOSS-01` completado y registrado en [`../PLAN_MAESTRO.md`](../PLAN_MAESTRO.md) (2026-12-03).
 - [ ] **Hito 1 (`biocore-pgx` / Rango III):** Pipeline `Nextflow DSL2 + Docker + CI verde` corriendo `GIAB NA12878/HG002` + `PharmCAT` con test automatizado contra verdad **`GeT-RM`** + PR abierto/aceptado en `nf-core`.
 - [ ] **Hito 2 (Postulación Activa v1):** CV en inglés actualizado + GitHub Profile README + 10–15 postulaciones semanales a vacantes bioinformáticas remotas.
 - [ ] **Hito 3 (`biocore-etl` v0.1):** Compilador `Python + DuckDB + Parquet` integrando `LOINC` (rescate de Interlab 851) + `RxNorm/OpenFDA/CIMA` + `CPIC` + `ChEMBL` + `LiverTox` con `build_manifest.json` auditable.
