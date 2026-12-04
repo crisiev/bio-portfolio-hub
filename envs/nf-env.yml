@@ -1,0 +1,10 @@
+name: nf-env
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - openjdk=25.0.2
+  - nextflow=26.04.6
+  - nf-core=4.1.0
+  - nf-test=0.9.5
+  - mosdepth>=0.3.8

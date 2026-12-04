@@ -43,6 +43,17 @@ tmp/
 *.tmp
 *.log
 
+# 🔄 Artefactos de Ejecución Nextflow & nf-test (NUNCA subir a Git)
+.nextflow/
+.nextflow.log*
+work/
+.nf-test/
+trace*.txt
+timeline*.html
+report*.html
+dag*.html
+dag*.dot
+
 # 🐍 Entornos Virtuales y Cache de Python
 __pycache__/
 *.py[cod]

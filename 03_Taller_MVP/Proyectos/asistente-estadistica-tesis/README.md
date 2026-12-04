@@ -19,7 +19,8 @@ Una API RESTful robusta y contenerizada que expone algoritmos matemáticos y bio
 
 ### Capacidades Actuales (MVP)
 - **Termodinámica de ADN (`/tm`)**: Cálculo instantáneo de la Temperatura de Fusión (Tm) usando la regla de Wallace para validación de primers cortos.
-- **Inferencia Estadística (`/v1/stats`)**: Pipeline automatizado de validación de varianzas y aplicación del Test T de Student.
+- **Inferencia Estadística (`POST /api/v1/stats/ttest`)**: Pipeline automatizado de validación de varianzas y aplicación del Test T de Student.
+- **Landing & Health Check (`GET /landing`, `GET /`)**: Interfaz de lista de espera y verificación de estado de servicio (base para el frontend interactivo `MVP-006`).
 
 ---
 

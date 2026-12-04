@@ -1,5 +1,5 @@
-import pytest
 from src.services.tm_calculator import calculate_tm
+
 
 def test_calculate_tm_wallace():
     """
@@ -10,6 +10,6 @@ def test_calculate_tm_wallace():
     """
     secuencia = "ATGC"
     resultado = calculate_tm(secuencia)
-    
+
     assert resultado == 12.0
     assert isinstance(resultado, float)

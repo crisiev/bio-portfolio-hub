@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+tests/
+Dockerfile
+Makefile
+pytest.ini
+README.md
+requirements-dev.txt
+.git/

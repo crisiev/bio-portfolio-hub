@@ -1,5 +1,6 @@
 from Bio.SeqUtils import MeltingTemp as mt
 
+
 def calculate_tm(secuencia: str) -> float:
     """
     Calcula la Temperatura de Fusión (Tm) usando la regla de Wallace.

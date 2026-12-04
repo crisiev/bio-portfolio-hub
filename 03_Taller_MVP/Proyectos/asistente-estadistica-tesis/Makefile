@@ -1,7 +1,10 @@
-.PHONY: install test lint format run clean
+.PHONY: install install-dev test lint format run clean
 
 install:
 	pip install -r requirements.txt
+
+install-dev:
+	pip install -r requirements-dev.txt
 
 test:
 	python -m pytest tests/ -v

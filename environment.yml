@@ -2,10 +2,20 @@ name: bio-env
 channels:
   - conda-forge
   - bioconda
-  - defaults
 dependencies:
-  - python=3.11
-  - biopython>=1.81
-  - pandas>=2.0.0
-  - pytest>=7.4.0
-  - fastqc>=0.12.1
+  - python=3.11.15
+  - openjdk=17.0.18
+  - biopython=1.87
+  - pandas=3.0.5
+  - pytest=9.1.1
+  - fastqc=0.12.1
+  - fastp=1.3.6
+  - bwa=0.7.19
+  - star=2.7.10b
+  - samtools>=1.19
+  - bcftools=1.24
+  - gatk4=4.6.2.0
+  - snpeff=5.2
+  - snpsift=5.2
+  - salmon=2.7.0
+  - multiqc=1.35
