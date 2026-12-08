@@ -1,7 +1,7 @@
 nextflow.enable.dsl = 2
 
 process FASTQC {
-    conda "/home/admin/miniforge3/envs/bio-env"
+    conda "bioconda::fastqc=0.12.1"
     publishDir "${projectDir}/results/fastqc", mode: 'copy'
     input:
     path reads
