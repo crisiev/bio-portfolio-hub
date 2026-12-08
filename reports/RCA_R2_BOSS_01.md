@@ -31,3 +31,6 @@ Se recibió un dataset bacteriano (*E. coli*, `NC_000913.3`) con fallos silencio
   - `NC_000913.3:251` (`G → A`, transición, `QUAL = 1598.06`, `DP = 36`, `MQ = 60`)
   - `NC_000913.3:321` (`T → A`, transversión, `QUAL = 1329.06`, `DP = 30`, `MQ = 60`)
 - **`bcftools stats`:** `number of SNPs: 2`, `TSTV: 1 ts, 1 tv (ratio 1.00)`.
+
+- **Evidencia hallazgo #1 (antes):** [`boss_fastp_cursed.json`](boss_fastp_cursed.json) · [`.html`](boss_fastp_cursed.html) — `fastp` sobre `sample_cursed.fastq.gz`: solo 19 lecturas procesadas, sin error de salida.
+- **Evidencia hallazgo #1 (después):** [`boss_fastp.json`](boss_fastp.json) · [`.html`](boss_fastp.html) — `fastp` sobre `sample_repaired.fastq.gz`: 48/48 lecturas pasan el filtro.

@@ -90,3 +90,7 @@ desktop.ini
 # Local archival originals: preserve locally, do not publish
 _archivacion/
 !_archivacion/.gitkeep
+
+# Salidas regenerables: datos de MultiQC (el HTML consolidado sí se versiona) y results de pipelines Nextflow
+reports/multiqc_report_data/
+02_Campana/*/results/
