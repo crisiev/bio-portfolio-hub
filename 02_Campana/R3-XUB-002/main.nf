@@ -1,6 +1,9 @@
+params.samplesheet = "${projectDir}/samplesheet.csv"
+params.outdir      = "${projectDir}/results"
+
 process FASTQC {
     conda "bioconda::fastqc=0.12.1"
-    publishDir "${projectDir}/results/fastqc", mode: 'copy'
+    publishDir "${params.outdir}/fastqc", mode: 'copy'
 
     input:
     tuple val(meta), path(reads)
@@ -13,9 +16,10 @@ process FASTQC {
     fastqc ${reads}
     """
 }
+
 process MULTIQC {
     conda "bioconda::multiqc=1.25"
-    publishDir "${projectDir}/results/multiqc", mode: 'copy'
+    publishDir "${params.outdir}/multiqc", mode: 'copy'
 
     input:
     path reports
@@ -30,7 +34,7 @@ process MULTIQC {
 }
 
 workflow {
-    reads_ch = Channel.fromPath("${projectDir}/samplesheet.csv")
+    reads_ch = Channel.fromPath(params.samplesheet)
         .splitCsv(header:true)
         .map { row -> [ [id: row.sample, group: row.group], file("${projectDir}/${row.fastq}", checkIfExists: true) ] }
     FASTQC(reads_ch)
