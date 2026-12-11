@@ -19,7 +19,7 @@
 ## 📋 1. Columnas del Tablero Kanban
 
 ### 📥 Backlog (Por hacer)
-- [ ] `MVP-006` — Frontend mínimo interactivo: formulario que llama a la API FastAPI (`/tm` y/o `/api/v1/stats/ttest`) y renderiza el resultado (Semana 10 Día 3)
+- [x] `MVP-006` — Frontend mínimo interactivo: formulario que llama a la API FastAPI (`/tm` y/o `/api/v1/stats/ttest`) y renderiza el resultado (Semana 10 Día 3) (2026-12-11)
 - [ ] `MVP-009` — Despliegue cloud de la API + frontend con URL pública (Semana 14 Día 3)
 - [ ] `MVP-010` — Refinamiento de landing de conversión conectada a la app viva (Semana 14 Día 3)
 

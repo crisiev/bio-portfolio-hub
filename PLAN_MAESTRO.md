@@ -681,10 +681,10 @@ Horas acumuladas: [actualizar aquí]
 | **Rango actual** | **III (Arquitecto de Flujos) 🛡️** *(Rango II Completo ✅)* |
 | **XP actual** | **1600** (🏆 Rango I + Rango II Completos) |
 | **Último ejercicio cerrado** | `R3-XUB-002` (Canales Nextflow: samplesheet, meta map, params y recursos) |
-| **Horas acumuladas** | **163 h** |
-| **Semana actual** | **Semana 10 en curso (13.5 h reales)** — falta `MVP-006` (3 h) y 1 h `nf-core` Slack |
-| **Próximo ejercicio** | `MVP-006` (frontend conectado a FastAPI, 3 h) → `nf-core` Slack (1 h) |
-| **Sprint MVP actual** | Sprint 0 cerrado (`MVP-001`..`MVP-005` + `MVP-011` temprana) → En puerta: Sprint 1 (`MVP-006` en Sem. 10 Día 3) |
+| **Horas acumuladas** | **166 h** |
+| **Semana actual** | **Semana 10 casi cerrada (16.5 h reales)** — falta 1 h `nf-core` Slack |
+| **Próximo ejercicio** | Unirse a `nf-core` Slack (1 h) → Semana 11 (requiere Docker y Apptainer en WSL) |
+| **Sprint MVP actual** | Sprint 1 en curso: `MVP-006` cerrado (frontend `/tm` + t-test) → siguiente `MVP-009` |
 | **Vacantes aplicadas** | 0 (Apertura de canal de postulación activa) |
 
 ---
