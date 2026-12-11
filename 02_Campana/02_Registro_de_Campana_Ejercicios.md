@@ -8,10 +8,10 @@
 | Campo | Valor |
 |---|---|
 | Rango actual | III — Arquitecto de Flujos 🛡️ *(Rango II Completo ✅)* |
-| XP actual | 1500 |
-| Último ejercicio cerrado | `R2-BOSS-01` — ☠ Los Datos Malditos (Jefe Rango II derrotado) |
-| Próximo ejercicio | `R3-XUB-001` — Primer pipeline Nextflow DSL2 |
-| Siguiente bloque | Semana 10 Día 1 (tras 1h de `nf-core` Slack) |
+| XP actual | 1600 |
+| Último ejercicio cerrado | `R3-XUB-002` — Canales Nextflow (samplesheet, meta map, params, recursos) |
+| Próximo ejercicio | `MVP-006` — Frontend conectado a FastAPI |
+| Siguiente bloque | Semana 10 Día 3 (3 h de `MVP-006`) + 1 h `nf-core` Slack |
 
 > El orden cronológico lo define el calendario del Plan Maestro, no la numeración del ticket. Por eso el primer ejercicio fue `R1-XUB-002`.
 
@@ -50,6 +50,8 @@
 | `R2-XUB-010` | 2026-09-08 | 50 | Expresión diferencial DESeq2, VST, PCA, Volcano Plot, Dispersión y MA-Plot | El modelo Binomial Negativo con encogimiento Bayesiano de LFC y dispersión evita falsos positivos por sobredispersión biológica. |
 | `R2-XUB-011` | 2026-09-08 | 25 | Agregación MultiQC multicapa y auditoría de métricas como cliente/auditor | La consolidación transversal de métricas detecta sesgos de biblioteca, tasas de mapeo y anomalías antes de emitir informes. |
 | `R2-BOSS-01` | 2026-12-03 | 275 | ☠ Los Datos Malditos: rescate FASTQ (`awk`), `samtools -S`, `AddOrReplaceReadGroups`, `HaplotypeCaller`, `bcftools` (`INFO/DP`) y RCA | El 40% del trabajo real es depurar datos rotos sin congelarse; validar integridad y cabeceras antes de lanzar pipelines pesados. |
+| `R3-XUB-001` | 2026-12-08 | 50 | Primer pipeline Nextflow DSL2: un proceso, conda por proceso y `publishDir` | Un pipeline reproducible declara su entorno junto al proceso, no en rutas absolutas. |
+| `R3-XUB-002` | 2026-12-10 | 50 | Canales Nextflow: samplesheet, meta map, `collect`, `params`, `-resume`, reportes y recursos por proceso | La caché se rompe por script, inputs o entorno; los recursos y `--outdir` no la invalidan. |
 
 **XP total actual:** 1500  
 **Rango:** III — Arquitecto de Flujos 🛡️ (Rango II Completo ✅)
