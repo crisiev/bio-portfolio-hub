@@ -682,8 +682,8 @@ Horas acumuladas: [actualizar aquí]
 | **XP actual** | **1600** (🏆 Rango I + Rango II Completos) |
 | **Último ejercicio cerrado** | `R3-XUB-002` (Canales Nextflow: samplesheet, meta map, params y recursos) |
 | **Horas acumuladas** | **166 h** |
-| **Semana actual** | **Semana 10 casi cerrada (16.5 h reales)** — falta 1 h `nf-core` Slack |
-| **Próximo ejercicio** | Unirse a `nf-core` Slack (1 h) → Semana 11 (requiere Docker y Apptainer en WSL) |
+| **Semana actual** | **Semana 10 cerrada (16.5 h reales)** — 1 h `nf-core` Slack diferida (no contada en las horas) |
+| **Próximo ejercicio** | Semana 11 (requiere Docker y Apptainer en WSL); pendiente diferido: unirse a `nf-core` Slack (1 h) |
 | **Sprint MVP actual** | Sprint 1 en curso: `MVP-006` cerrado (frontend `/tm` + t-test) → siguiente `MVP-009` |
 | **Vacantes aplicadas** | 0 (Apertura de canal de postulación activa) |
 

@@ -10,8 +10,8 @@
 | Rango actual | III — Arquitecto de Flujos 🛡️ *(Rango II Completo ✅)* |
 | XP actual | 1600 |
 | Último ejercicio cerrado | `R3-XUB-002` — Canales Nextflow (samplesheet, meta map, params, recursos) |
-| Próximo ejercicio | Unirse a `nf-core` Slack (1 h) → Semana 11 |
-| Siguiente bloque | Semana 10 cierre (1 h `nf-core` Slack); `MVP-006` cerrado 2026-12-11 |
+| Próximo ejercicio | Semana 11 (Docker y Apptainer en WSL); diferido: `nf-core` Slack (1 h) |
+| Siguiente bloque | Semana 11 Día 1 |
 
 > El orden cronológico lo define el calendario del Plan Maestro, no la numeración del ticket. Por eso el primer ejercicio fue `R1-XUB-002`.
 
