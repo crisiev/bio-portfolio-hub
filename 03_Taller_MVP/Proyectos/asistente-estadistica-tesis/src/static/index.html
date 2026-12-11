@@ -23,7 +23,8 @@
             justify-content: center;
             align-items: center;
             min-height: 100vh;
-            overflow: hidden;
+            overflow-x: hidden;
+            overflow-y: auto;
             position: relative;
         }
         .blob {
@@ -78,7 +79,8 @@
             flex-direction: column;
             gap: 1rem;
         }
-        input[type="email"] {
+        input[type="email"],
+        input[type="text"] {
             padding: 1rem 1.5rem;
             border-radius: 12px;
             border: 1px solid var(--glass-border);
@@ -88,7 +90,8 @@
             outline: none;
             transition: all 0.3s ease;
         }
-        input[type="email"]:focus {
+        input[type="email"]:focus,
+        input[type="text"]:focus {
             border-color: var(--accent);
             box-shadow: 0 0 15px var(--accent-glow);
         }
@@ -119,6 +122,55 @@
             <input type="email" placeholder="tu-correo@universidad.edu" required>
             <button type="submit">Unirse a la Lista de Espera 🚀</button>
         </form>
+        <hr style="border:0;border-top:1px solid var(--glass-border);margin:2rem 0">
+        <form id="tm-form">
+            <input type="text" id="seq" placeholder="Secuencia de ADN (ej. ATGCATGC)" required pattern="[ATGCatgc]+">
+            <button type="submit">Calcular Tm</button>
+        </form>
+        <p id="tm-result" style="margin:1.5rem 0 0"></p>
+        <hr style="border:0;border-top:1px solid var(--glass-border);margin:2rem 0">
+        <form id="tt-form">
+            <input type="text" id="ga" placeholder="Grupo A (ej. 1, 2, 3, 4, 5)" required>
+            <input type="text" id="gb" placeholder="Grupo B (ej. 3, 4, 5, 6, 9)" required>
+            <button type="submit">Comparar grupos (t-test)</button>
+        </form>
+        <p id="tt-result" style="margin:1.5rem 0 0"></p>
     </div>
+    <script>
+    document.getElementById("tm-form").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const seq = document.getElementById("seq").value.trim();
+        const out = document.getElementById("tm-result");
+        out.textContent = "Calculando...";
+        try {
+            const res = await fetch("/tm?secuencia=" + encodeURIComponent(seq));
+            if (!res.ok) throw new Error("HTTP " + res.status);
+            const data = await res.json();
+            out.textContent = data.secuencia + " → Tm = " + data.tm_wallace + " °C";
+        } catch (err) {
+            out.textContent = "Error: " + err.message;
+        }
+    });
+    document.getElementById("tt-form").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const parse = (id) => document.getElementById(id).value
+            .split(",").map((x) => parseFloat(x.trim())).filter((x) => !Number.isNaN(x));
+        const out = document.getElementById("tt-result");
+        const body = { sample_a: parse("ga"), sample_b: parse("gb") };
+        out.textContent = "Calculando...";
+        try {
+            const res = await fetch("/api/v1/stats/ttest", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(body),
+            });
+            const data = await res.json();
+            if (!res.ok) throw new Error(typeof data.detail === "string" ? data.detail : "HTTP " + res.status);
+            out.textContent = "p = " + data.p_value.toFixed(4) + " | " + data.interpretation;
+        } catch (err) {
+            out.textContent = "Error: " + err.message;
+        }
+    });
+    </script>
 </body>
 </html>
