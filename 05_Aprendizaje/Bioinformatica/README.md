@@ -22,6 +22,7 @@
 - 🏗️ **[Arquitectura de Entornos & Stack Global](./ARQUITECTURA_ENTORNOS_Y_STACK_GLOBAL.md)**
 - 🧬 **[Hoja de Ruta: ADN Personal & Motor Genotipo ↔ Fenotipo](./HOJA_DE_RUTA_ADN_PERSONAL_Y_MOTOR_BIOMARCADORES.md)**
 - 🏛️ **[Medicina de Precisión Integral, Redes Alostéricas & Awareness](./MEDICINA_DE_PRECISION_Y_REDES_BIOLOGICAS.md)**
+- 💊 **[Descubrimiento de Fármacos — El Puente Ómico](./DESCUBRIMIENTO_DE_FARMACOS_PUENTE_OMICO.md)** (por qué ómica y química computacional son dos mitades del mismo proceso)
 
 [⬆️ Volver al inicio](#-tabla-de-contenidos)
 
