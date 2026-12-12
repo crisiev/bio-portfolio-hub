@@ -1,0 +1,4 @@
+sample,group,fastq
+ctrl_1,ctrl,../../data/raw/rnaseq/ctrl_1.fastq.gz
+ctrl_2,ctrl,../../data/raw/rnaseq/ctrl_2.fastq.gz
+treat_1,treat,../../data/raw/rnaseq/treat_1.fastq.gz
