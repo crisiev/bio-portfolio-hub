@@ -1,0 +1,9 @@
+#!genome-build ASM584v2
+Chromosome	ena	gene	190	255	.	+	.	gene_id "b0001"; gene_name "thrL"; gene_biotype "protein_coding";
+Chromosome	ena	CDS	190	255	.	+	0	gene_id "b0001"; gene_name "thrL"; transcript_id "AAC73112";
+Chromosome	ena	gene	337	2799	.	+	.	gene_id "b0002"; gene_name "thrA"; gene_biotype "protein_coding";
+Chromosome	ena	exon	337	2799	.	+	.	gene_id "b0002"; gene_name "thrA"; transcript_id "AAC73113";
+Chromosome	ena	gene	2801	3733	.	+	.	gene_id "b0003"; gene_name "thrB"; gene_biotype "protein_coding";
+Chromosome	ena	gene	5234	5530	.	-	.	gene_id "b0004"; gene_name "tRNA-Thr1"; gene_biotype "tRNA";
+Chromosome	ena	gene	362455	365529	.	-	.	gene_id "b0344"; gene_name "lacZ"; gene_biotype "protein_coding";
+Chromosome	ena	exon	362455	365529	.	-	.	gene_id "b0344"; gene_name "lacZ"; transcript_id "AAC73447";

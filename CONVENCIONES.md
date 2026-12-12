@@ -39,7 +39,7 @@
 |-------------------|-----------|
 | **Gobernanza** (cómo trabajar) | Raíz: [`README.md`](./README.md), [`AGENTS.md`](./AGENTS.md), [`CONVENCIONES.md`](./CONVENCIONES.md), [`PLAN_MAESTRO.md`](./PLAN_MAESTRO.md) |
 | **01 Estrategia** (fuente de verdad) | [`01_Estrategia/`](./01_Estrategia/) — Documentos `01_` a `08_` |
-| **02 Campaña** (sistema gamificado) | [`02_Campana/`](./02_Campana/) — Baselines `01_` a `04_` |
+| **02 Campaña** (sistema gamificado) | [`02_Campana/`](./02_Campana/) — Baselines `01_` a `04_` + carril complementario `05_` |
 | **03 Taller MVP** (producto y negocio) | [`03_Taller_MVP/`](./03_Taller_MVP/) |
 | **04 Bitácora** (registro fechado & Git) | [`04_Bitacora/`](./04_Bitacora/) |
 | **05 Aprendizaje** (notas por dominio) | [`05_Aprendizaje/`](./05_Aprendizaje/) |

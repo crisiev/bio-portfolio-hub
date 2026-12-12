@@ -61,6 +61,7 @@
 - [`02_Registro_de_Campana_Ejercicios.md`](./02_Campana/02_Registro_de_Campana_Ejercicios.md)
 - [`03_Glosario_Maestro_Bioinformatica.md`](./02_Campana/03_Glosario_Maestro_Bioinformatica.md)
 - [`04_Roadmap_Bioinformatica_Junior.md`](./02_Campana/04_Roadmap_Bioinformatica_Junior.md)
+- [`05_Microsesiones_Complementarias.md`](./02_Campana/05_Microsesiones_Complementarias.md) — carril paralelo de 35 microsesiones (1 tema/día, 30–45 min) con práctica en [`practice_sandbox/`](./practice_sandbox/README.md)
 
 ### 🏬 Pilar 3: [`03_Taller_MVP/`](./03_Taller_MVP/) (Producto Comercial)
 - [`IDEAS.md`](./03_Taller_MVP/IDEAS.md) · [`TABLERO.md`](./03_Taller_MVP/TABLERO.md) · [`Roadmap_Monetizacion.md`](./03_Taller_MVP/Roadmap_Monetizacion.md) · [`Modelo_de_Valor/`](./03_Taller_MVP/Modelo_de_Valor/README.md)

@@ -1,0 +1,14 @@
+##fileformat=VCFv4.2
+##contig=<ID=Chromosome,length=4641652>
+##INFO=<ID=DP,Number=1,Type=Integer,Description="Total depth">
+##INFO=<ID=ANN,Number=.,Type=String,Description="Functional annotations: Allele|Annotation|Impact|Gene">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	SAMPLE1
+Chromosome	150	var1	A	G	50	PASS	DP=30;ANN=G|upstream_gene_variant|MODIFIER|thrL	GT	0/1
+Chromosome	192	var2	A	T	60	PASS	DP=42;ANN=T|start_lost|HIGH|thrL	GT	1/1
+Chromosome	200	var3	C	CT	55	PASS	DP=25;ANN=CT|frameshift_variant|HIGH|thrL	GT	0/1
+Chromosome	1021	var4	G	A	12	LowQual	DP=4;ANN=A|missense_variant|MODERATE|thrA	GT	0/1
+Chromosome	1500	var5	C	T	80	PASS	DP=60;ANN=T|synonymous_variant|LOW|thrA	GT	1/1
+Chromosome	2900	var6	T	C	70	PASS	DP=51;ANN=C|missense_variant|MODERATE|thrB	GT	0/1
+Chromosome	3100	var7	AT	A	45	PASS	DP=33;ANN=A|frameshift_variant|HIGH|thrB	GT	0/1
+Chromosome	363000	var8	G	T	65	PASS	DP=48;ANN=T|stop_gained|HIGH|lacZ	GT	1/1

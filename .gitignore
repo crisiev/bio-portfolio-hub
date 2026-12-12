@@ -94,3 +94,11 @@ _archivacion/
 # Salidas regenerables: datos de MultiQC (el HTML consolidado sí se versiona) y results de pipelines Nextflow
 reports/multiqc_report_data/
 02_Campana/*/results/
+
+# Practice sandbox: muestras diminutas y sinteticas para ejercicios (si se versionan)
+!practice_sandbox/
+!practice_sandbox/*.fastq
+!practice_sandbox/*.fasta
+!practice_sandbox/*.gtf
+!practice_sandbox/*.vcf
+!practice_sandbox/*.tsv

@@ -22,6 +22,8 @@
 - [4. Módulos Electivos & Anexo de Curiosidad Técnica 📦](#-módulos-electivos--anexo-de-curiosidad-técnica-)
   - [Anexo A: Hardening & DevSecOps (AthenaOS, LUKS, GPG) 🔐](#anexo-a-hardening--devsecops-athenaos-luks-gpg-)
   - [Anexo B: Machine Learning Teórico & Tuning Avanzado 🤖](#anexo-b-machine-learning-teórico--tuning-avanzado-)
+  - [Anexo C: Biofísica Computacional, IA Estructural & Farmacogenómica de Precisión ⚛️💊](#anexo-c-biofísica-computacional-ia-estructural--farmacogenómica-de-precisión-️)
+  - [Anexo D: Carril de Microsesiones Complementarias ⚡](#anexo-d-carril-de-microsesiones-complementarias-)
 - [5. Ecosistema BioSocial](#-ecosistema-biosocial-comunidades-networking-e-inglés-c1)
 - [6. Resumen de Carga por Rango](#-resumen-de-carga-por-rango)
 - [7. Carril Paralelo: Taller MVP](#-carril-paralelo-taller-mvp-producto-vendible)
@@ -227,6 +229,14 @@ Cada ejercicio del Registro de Campaña tiene una dificultad (★). Esta tabla d
 - `[ELECTIVO-CADD] R5-STR-003`: Simulación de dinámica molecular en solvente explícito (OpenMM / GROMACS) y análisis RMSD/RMSF (12 h).
 - `[ELECTIVO-CADD] R5-BOSS-01`: **☠ EL COMPLEJO MACROMOLECULAR: Variant-to-Structure-to-Affinity e2e** (10 h).
 
+> [!TIP]
+> Antes de entrar al Anexo C, lee el puente conceptual [`DESCUBRIMIENTO_DE_FARMACOS_PUENTE_OMICO.md`](./05_Aprendizaje/Bioinformatica/DESCUBRIMIENTO_DE_FARMACOS_PUENTE_OMICO.md): explica por qué la ómica (etapas de blanco y biomarcadores) y la química computacional (etapas de candidato) son dos mitades de un mismo proceso.
+
+### Anexo D: Carril de Microsesiones Complementarias ⚡
+- **35 microsesiones de 30–45 min (1 tema por día)**, definidas en [`02_Campana/05_Microsesiones_Complementarias.md`](./02_Campana/05_Microsesiones_Complementarias.md).
+- Cubren huecos de producción no practicados en la Línea Troncal: `sed`/`awk` como habilidad aislada, Snakemake y comparación con Nextflow, el porqué de Apptainer sobre Docker, SRA/GEO, edgeR, *batch effects* y contaminación, VEP/ANNOVAR, pruebas e integración continua de pipelines, conciencia regulatoria (GxP) y el puente ómica → fármaco.
+- **Carril paralelo:** no se suma al calendario de 404.5 h ni altera los rangos; los bloques B y C (Nextflow, contenedores) se recomiendan **antes o durante** la Semana 10–11.
+
 ---
 
 ## 🌐 ECOSISTEMA BIOSOCIAL: Comunidades, Networking e Inglés C1
@@ -320,6 +330,7 @@ Corre en paralelo desde la Semana 4. El calendario de 25 semanas incluye únicam
 | **TOTAL CALENDARIZADO (Semanas 1–25)** | **404.5 h** |
 | Backlog MVP no calendarizado | 65 h estimadas |
 | Diferenciales (opcionales, post-Rango V) | 60 h estimadas |
+| Carril de Microsesiones Complementarias (Anexo D, paralelo, 30–45 min/día) | ~18–26 h estimadas |
 
 ---
 
