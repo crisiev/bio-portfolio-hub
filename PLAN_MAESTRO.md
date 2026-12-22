@@ -693,8 +693,8 @@ Horas acumuladas: [actualizar aquí]
 | **XP actual** | **2045 / 5345** *(conciliado por tabla de dificultad: R1 695 + R2 950 + R3 400)* |
 | **Último ejercicio cerrado** | `R3-XUB-006` (Apptainer: `.sif` desde `docker-daemon://` y perfil `apptainer` verificado con Nextflow, 2026-12-19). Semana 11 (`R3-XUB-003`, `004`, `005`) cerrada con registro retroactivo basado en commits `80f0940` y `2a83ee9` |
 | **Horas acumuladas** | **~189 h estimadas** *(166 h cerradas en Semana 10 + 21 h plan de `R3-XUB-003..006` + ~2 h `R3-ROCKY-01` parte cliente)* |
-| **Semana actual** | **Semana 12 Día 1 cerrado (lado cliente)** — `R3-XUB-006` cerrado; `R3-ROCKY-01` parte cliente hecha (claves, permisos, `~/.ssh/config`, multiplexación medida); falta servidor propio con `sshd`. 1 h `nf-core` Slack sigue diferida ([nf-co.re/join](https://nf-co.re/join)) |
-| **Próximo ejercicio** | **Semana 12 Día 2:** `R3-ROCKY-02` (SLURM `sbatch`, en teoría o con SLURM local de un nodo) → **Día 3:** `R3-NFCORE-01` (requiere Slack `nf-core` y fork). Decisión 2026-12-22: no instalar Rocky; AlmaLinux 9 (RHEL 9) cubre los mismos comandos |
+| **Semana actual** | **Semana 12 Día 2 iniciando** — Día 1 cerrado (`R3-XUB-006` + `R3-ROCKY-01` parte cliente). **`nf-core` Slack completado (2026-12-22)**. Decisión 2026-12-22: no instalar Rocky; instalar SLURM local de un nodo en `AlmaLinux-9` WSL |
+| **Próximo ejercicio** | **Semana 12 Día 2:** `R3-ROCKY-02` (instalar SLURM en `AlmaLinux-9` WSL: `munge` + `slurmctld` + `slurmd`, `sbatch`, `squeue`, `sacct`) → **Día 3:** `R3-NFCORE-01` (PR en `nf-core`) |
 | **Sprint MVP actual** | Sprint 1 en curso: `MVP-006` cerrado (frontend `/tm` + t-test) → siguiente `MVP-009` |
 | **Vacantes aplicadas** | 0 (Apertura de canal de postulación activa) |
 

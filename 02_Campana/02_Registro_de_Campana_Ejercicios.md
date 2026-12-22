@@ -10,7 +10,7 @@
 | Rango actual | III — Arquitecto de Flujos 🛡️ *(Rango II Completo ✅)* |
 | XP actual | 2045 / 5345 *(tabla de dificultad: R1 695 + R2 950 + R3 400)* |
 | Último ejercicio cerrado | `R3-XUB-006` — Apptainer para HPC (2026-12-19). Semana 11 (`R3-XUB-003`, `004`, `005`) conciliada retroactivamente desde commits `80f0940` y `2a83ee9` |
-| Próximo ejercicio | `R3-ROCKY-02` (SLURM `sbatch`, teoría o instalación local); `R3-ROCKY-01` parte servidor pendiente de `sshd`; diferido: `nf-core` Slack (`https://nf-co.re/join`) |
+| Próximo ejercicio | `R3-ROCKY-02` (instalar SLURM local en `AlmaLinux-9` WSL + `sbatch`); `nf-core` Slack completado (2026-12-22); `R3-ROCKY-01` parte servidor (`sshd`) opcional sin Rocky |
 | Siguiente bloque | Semana 12 Día 2 |
 
 > El orden cronológico lo define el calendario del Plan Maestro, no la numeración del ticket. Por eso el primer ejercicio fue `R1-XUB-002`.
