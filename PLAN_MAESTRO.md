@@ -50,7 +50,7 @@
 | **Materias universitarias cubiertas** | 23 pendientes |
 | **Integración BioSocial** | Discords (Biocord/Bioinformatics), Reddit Campaign, BioStars, Prompt Voz IA (Inglés C1) |
 | **Semanas estimadas (3 días/sem)** | **28–32 semanas (~7–8 meses)** |
-| **XP total disponible** | 3890 XP |
+| **XP total disponible** | 5345 XP *(conciliado por tabla de dificultad)* |
 | **Fecha estimada de empleo-ready** | Marzo–Abril 2027 |
 
 [⬆️ Volver al inicio](#-tabla-de-contenidos)
@@ -100,7 +100,7 @@ Cada ejercicio del Registro de Campaña tiene una dificultad (★). Esta tabla d
 | R1-XUB-012 | **GitHub Profile README**: Montar perfil `crisiev/crisiev` con stats, stack y repos destacados | ★★ | **2.5 h** | D9-Negocio: Personal Branding |
 | **R1-BOSS-01** | **☠ EL REPOSITORIO FANTASMA** | **★★★★★** | **10 h** | D9-Negocio: portafolio |
 
-| Subtotal Rango I | **15 ejercicios + 1 jefe** | **57 h** | **600 XP** |
+| Subtotal Rango I | **15 ejercicios + 1 jefe** | **56.5 h** | **695 XP** |
 |---|---|---|---|
 
 ---
@@ -126,7 +126,7 @@ Cada ejercicio del Registro de Campaña tiene una dificultad (★). Esta tabla d
 | R2-XUB-011 | MultiQC de todo el pipeline, leerlo como cliente | ★★ | **2.5 h** | D3-NGS: QC |
 | **R2-BOSS-01** | **☠ LOS DATOS MALDITOS** | **★★★★★** | **12 h** | D3-NGS + D1-CLI: debug |
 
-| Subtotal Rango II | **12 ejercicios** | **77 h** | **650 XP** |
+| Subtotal Rango II | **12 ejercicios** | **77 h** | **950 XP** |
 |---|---|---|---|
 
 ---
@@ -152,7 +152,7 @@ Cada ejercicio del Registro de Campaña tiene una dificultad (★). Esta tabla d
 | R3-NFCORE-01 | **Contribución Open Source**: PR aceptado en nf-core (fix, docs o module) | ★★★★ | **8 h** | D4+D9: Colaboración real |
 | **R3-BOSS-01** | **☠ EL CLIENTE QUE CAMBIA DE IDEA** | **★★★★★** | **10 h** | D9-Negocio: presión |
 
-| Subtotal Rango III | **12 ejercicios** | **79.5 h** | **825 XP** |
+| Subtotal Rango III | **12 ejercicios** | **79.5 h** | **1100 XP** |
 |---|---|---|---|
 
 ---
@@ -177,7 +177,7 @@ Cada ejercicio del Registro de Campaña tiene una dificultad (★). Esta tabla d
 | R4-CLOUD-02 | Benchmark de tiempo/costo en AWS Batch | ★★★★ | **7 h** | D5-HPC: Cloud AWS |
 | **R4-BOSS-01** | **☠ EL DESPLIEGUE CLOUD & SINGLE-CELL (Auditoría AWS)** | **★★★★★** | **10 h** | D5+D7+D9: cloud |
 
-| Subtotal Rango IV | **11 ejercicios** | **78 h** | **875 XP** |
+| Subtotal Rango IV | **11 ejercicios** | **78 h** | **1100 XP** |
 |---|---|---|---|
 
 ---
@@ -202,7 +202,7 @@ Cada ejercicio del Registro de Campaña tiene una dificultad (★). Esta tabla d
 | R5-ALL-007 | Simulacro de negociación salarial ($2,500 base) | ★★★★ | **4 h** | D9-Negocio: negociación |
 | **R5-BOSS-01** | **🐉 EL DRAGÓN: entrevista técnica completa en inglés + Live Coding** | **★★★★★** | **12 h** | D9-Negocio: entrevista |
 
-| Subtotal Rango V | **11 ejercicios** | **82 h** | **900 XP** |
+| Subtotal Rango V | **11 ejercicios** | **82 h** | **1500 XP** |
 |---|---|---|---|
 
 ---
@@ -288,12 +288,12 @@ If you are interested, please send me a DM or leave a comment here!
 
 | Rango | Ejercicios | Horas | XP | Semanas (a 16.5h/sem) | Proyectos de Portafolio |
 |-------|-----------|-------|-----|---------------------|------------------------|
-| I Aprendiz 🗡️ | 16 | **57 h** | 600 | ~3.5 sem | P1: seq-stats + Profile README |
-| II Domador ⚔️ | 12 | **77 h** | 650 | ~4.5 sem | P2: ngs-variant-calling |
-| III Arquitecto 🛡️ | 12 | **79.5 h** | 825 | ~5 sem | P3: ngs-nextflow + Open Source PR |
-| IV Guardián Cloud & Single-Cell 🧬☁️ | 11 | **78 h** | 875 | ~5 sem | P4: ngs-aws-singlecell deploy |
-| V Cazador Multi-Ómico 🐉 | 11 | **82 h** | 900 | ~5 sem | P5: blood-biomarker-dx |
-| **TOTAL** | **57 ejercicios + 5 jefes = 62 unidades** | **373.5 h** | **3850** | **~23 sem** | **5 repos + Profile README + PR** |
+| I Aprendiz 🗡️ | 16 | **56.5 h** | 695 | ~3.5 sem | P1: seq-stats + Profile README |
+| II Domador ⚔️ | 12 | **77 h** | 950 | ~4.5 sem | P2: ngs-variant-calling |
+| III Arquitecto 🛡️ | 12 | **79.5 h** | 1100 | ~5 sem | P3: ngs-nextflow + Open Source PR |
+| IV Guardián Cloud & Single-Cell 🧬☁️ | 11 | **78 h** | 1100 | ~5 sem | P4: ngs-aws-singlecell deploy |
+| V Cazador Multi-Ómico 🐉 | 11 | **82 h** | 1500 | ~5 sem | P5: blood-biomarker-dx |
+| **TOTAL** | **57 ejercicios + 5 jefes = 62 unidades** | **373 h** | **5345** | **~23 sem** | **5 repos + Profile README + PR** |
 
 ---
 
@@ -369,7 +369,7 @@ Corre en paralelo desde la Semana 4. El calendario de 25 semanas incluye únicam
 | **Día 1** | R1-BOSS-01 (☠ Repositorio Fantasma — auditoría hostil, 5h) | **5 h** | 53 h |
 | **Día 2** | R1-BOSS-01 (completar + correcciones, 5h) | **5 h** | 58 h |
 | **Día 3** | R2-XUB-001 (Trimming fastp, 2h) + **MVP-001** (FastAPI hola mundo, 3h) | **5 h** | 63 h |
-| **XP ganado:** 600 · **✅ RANGO I COMPLETO** · **🏆 Jefe R1 derrotado** |
+| **XP ganado:** 695 · **✅ RANGO I COMPLETO** · **🏆 Jefe R1 derrotado** |
 
 > **Entregable al cerrar Semana 4:** Repo `seq-stats` en GitHub + Perfil de GitHub `crisiev/crisiev` pulido con README profesional + Presencia activa en Biocord/Reddit.
 
@@ -418,7 +418,7 @@ Corre en paralelo desde la Semana 4. El calendario de 25 semanas incluye únicam
 | **Día 1** | R2-XUB-010 (DESeq2 completar, 4h) + R2-XUB-011 (MultiQC, 2.5h) | **6.5 h** | 137.5 h |
 | **Día 2** | R2-BOSS-01 (☠ Los Datos Malditos — debug bajo presión, 6h) | **6 h** | 143.5 h |
 | **Día 3** | R2-BOSS-01 (completar y documentar, 6h) + Unirse a nf-core Slack (1h) | **7 h** | 150.5 h |
-| **XP ganado:** 650 · **✅ RANGO II COMPLETO** · **🏆 Jefe R2 derrotado** |
+| **XP ganado:** 950 · **✅ RANGO II COMPLETO** · **🏆 Jefe R2 derrotado** |
 
 > **Entregable al cerrar Semana 9:** Repo `ngs-variant-calling` en GitHub. Miembro activo de nf-core Slack.
 
@@ -690,12 +690,11 @@ Horas acumuladas: [actualizar aquí]
 | **Campo** | **Valor** |
 |-------|-------|
 | **Rango actual** | **III (Arquitecto de Flujos) 🛡️** *(Rango II Completo ✅)* |
-| **XP actual** | **1600** (🏆 Rango I + Rango II Completos) |
-| **Último ejercicio cerrado** | `R3-XUB-006` (Apptainer: `.sif` desde `docker-daemon://` y perfil `apptainer` verificado con Nextflow, 2026-12-19). Previos con commit el 2026-12-12 pero **sin cierre documental** (bitácora/XP): `R3-XUB-003`, `R3-XUB-004`, `R3-XUB-005` |
-| **Horas acumuladas** | **166 h** |
-| **Semana actual** | **Semana 12 Día 1 en curso** — `R3-XUB-006` cerrado; `R3-ROCKY-01` parte cliente hecha (claves, permisos, `~/.ssh/config`, multiplexación medida); falta servidor propio con `sshd`. Semana 11: commits del 2026-12-12 sin bitácora. 1 h `nf-core` Slack sigue diferida |
-| **Próximo ejercicio** | Completar `R3-ROCKY-01` (servidor propio) → `R3-ROCKY-02` (SLURM `sbatch`, requiere instalar SLURM) → `R3-NFCORE-01` (requiere Slack `nf-core` y fork). Decisión 2026-12-22: no instalar Rocky; AlmaLinux 9 (RHEL 9) cubre los mismos comandos |
-| **Conciliación pendiente (2026-12-22)** | XP (1600) y horas (166 h) **no incluyen** Semana 11 ni Semana 12 Día 1: el Registro de Campaña tiene 3 valores de XP distintos (1600 / 1500 / suma de filas 1430). Ver auditoría en la bitácora del 2026-12-22 |
+| **XP actual** | **2045 / 5345** *(conciliado por tabla de dificultad: R1 695 + R2 950 + R3 400)* |
+| **Último ejercicio cerrado** | `R3-XUB-006` (Apptainer: `.sif` desde `docker-daemon://` y perfil `apptainer` verificado con Nextflow, 2026-12-19). Semana 11 (`R3-XUB-003`, `004`, `005`) cerrada con registro retroactivo basado en commits `80f0940` y `2a83ee9` |
+| **Horas acumuladas** | **~189 h estimadas** *(166 h cerradas en Semana 10 + 21 h plan de `R3-XUB-003..006` + ~2 h `R3-ROCKY-01` parte cliente)* |
+| **Semana actual** | **Semana 12 Día 1 cerrado (lado cliente)** — `R3-XUB-006` cerrado; `R3-ROCKY-01` parte cliente hecha (claves, permisos, `~/.ssh/config`, multiplexación medida); falta servidor propio con `sshd`. 1 h `nf-core` Slack sigue diferida ([nf-co.re/join](https://nf-co.re/join)) |
+| **Próximo ejercicio** | **Semana 12 Día 2:** `R3-ROCKY-02` (SLURM `sbatch`, en teoría o con SLURM local de un nodo) → **Día 3:** `R3-NFCORE-01` (requiere Slack `nf-core` y fork). Decisión 2026-12-22: no instalar Rocky; AlmaLinux 9 (RHEL 9) cubre los mismos comandos |
 | **Sprint MVP actual** | Sprint 1 en curso: `MVP-006` cerrado (frontend `/tm` + t-test) → siguiente `MVP-009` |
 | **Vacantes aplicadas** | 0 (Apertura de canal de postulación activa) |
 
