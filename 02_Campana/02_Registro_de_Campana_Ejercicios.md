@@ -9,9 +9,10 @@
 |---|---|
 | Rango actual | III — Arquitecto de Flujos 🛡️ *(Rango II Completo ✅)* |
 | XP actual | 1600 |
-| Último ejercicio cerrado | `R3-XUB-002` — Canales Nextflow (samplesheet, meta map, params, recursos) |
-| Próximo ejercicio | Semana 11 (Docker y Apptainer en WSL); diferido: `nf-core` Slack (1 h) |
-| Siguiente bloque | Semana 11 Día 1 |
+| Último ejercicio cerrado | `R3-XUB-006` — Apptainer para HPC (2026-12-19). Pendiente de registrar fila y XP: `R3-XUB-003`, `R3-XUB-004`, `R3-XUB-005` (commits del 2026-12-12) |
+| Próximo ejercicio | Completar `R3-ROCKY-01` (servidor propio con `sshd`) y `R3-ROCKY-02` (SLURM); diferido: `nf-core` Slack (1 h) |
+| Siguiente bloque | Semana 12 Día 2 |
+| Conciliación pendiente | Esta tabla tiene XP inconsistente: cabecera 1600, pie 1500, suma de filas 1430; el tablero muestra Rango III en 0 / 825 aunque hay 2 filas R3 (100 XP). Faltan filas de Rango I (`R1-XUB-002`, `003`, `004`, `005`, `R1-ROSA-01`, `R1-ROSA-02`, `R1-XUB-010`) y de Rango II (`R2-XUB-001`). Ver bitácora del 2026-12-22 |
 
 > El orden cronológico lo define el calendario del Plan Maestro, no la numeración del ticket. Por eso el primer ejercicio fue `R1-XUB-002`.
 

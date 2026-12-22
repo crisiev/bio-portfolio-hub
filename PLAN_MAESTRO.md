@@ -691,10 +691,11 @@ Horas acumuladas: [actualizar aquí]
 |-------|-------|
 | **Rango actual** | **III (Arquitecto de Flujos) 🛡️** *(Rango II Completo ✅)* |
 | **XP actual** | **1600** (🏆 Rango I + Rango II Completos) |
-| **Último ejercicio cerrado** | `R3-XUB-002` (Canales Nextflow: samplesheet, meta map, params y recursos) |
+| **Último ejercicio cerrado** | `R3-XUB-006` (Apptainer: `.sif` desde `docker-daemon://` y perfil `apptainer` verificado con Nextflow, 2026-12-19). Previos con commit el 2026-12-12 pero **sin cierre documental** (bitácora/XP): `R3-XUB-003`, `R3-XUB-004`, `R3-XUB-005` |
 | **Horas acumuladas** | **166 h** |
-| **Semana actual** | **Semana 10 cerrada (16.5 h reales)** — 1 h `nf-core` Slack diferida (no contada en las horas) |
-| **Próximo ejercicio** | Semana 11 (requiere Docker y Apptainer en WSL); pendiente diferido: unirse a `nf-core` Slack (1 h) |
+| **Semana actual** | **Semana 12 Día 1 en curso** — `R3-XUB-006` cerrado; `R3-ROCKY-01` parte cliente hecha (claves, permisos, `~/.ssh/config`, multiplexación medida); falta servidor propio con `sshd`. Semana 11: commits del 2026-12-12 sin bitácora. 1 h `nf-core` Slack sigue diferida |
+| **Próximo ejercicio** | Completar `R3-ROCKY-01` (servidor propio) → `R3-ROCKY-02` (SLURM `sbatch`, requiere instalar SLURM) → `R3-NFCORE-01` (requiere Slack `nf-core` y fork). Decisión 2026-12-22: no instalar Rocky; AlmaLinux 9 (RHEL 9) cubre los mismos comandos |
+| **Conciliación pendiente (2026-12-22)** | XP (1600) y horas (166 h) **no incluyen** Semana 11 ni Semana 12 Día 1: el Registro de Campaña tiene 3 valores de XP distintos (1600 / 1500 / suma de filas 1430). Ver auditoría en la bitácora del 2026-12-22 |
 | **Sprint MVP actual** | Sprint 1 en curso: `MVP-006` cerrado (frontend `/tm` + t-test) → siguiente `MVP-009` |
 | **Vacantes aplicadas** | 0 (Apertura de canal de postulación activa) |
 
