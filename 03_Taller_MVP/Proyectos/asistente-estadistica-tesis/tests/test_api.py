@@ -1,4 +1,5 @@
 from fastapi.testclient import TestClient
+
 from src.main import app
 
 # Cliente de pruebas que simula un navegador o Postman

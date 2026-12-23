@@ -1,12 +1,12 @@
 """FastAPI Application Main Entry Point."""
 
 from fastapi import FastAPI, Query
-from fastapi.staticfiles import StaticFiles
 from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 
-from src.services.tm_calculator import calculate_tm
 from src.api.routes import router as stats_router
 from src.core.config import settings
+from src.services.tm_calculator import calculate_tm
 
 app = FastAPI(
     title=settings.PROJECT_NAME,
