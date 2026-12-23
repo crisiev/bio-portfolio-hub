@@ -692,9 +692,9 @@ Horas acumuladas: [actualizar aquí]
 | **Rango actual** | **III (Arquitecto de Flujos) 🛡️** *(Rango II Completo ✅)* |
 | **XP actual** | **2145 / 5345** *(conciliado por tabla de dificultad: R1 695 + R2 950 + R3 500)* |
 | **Último ejercicio cerrado** | `R3-ROCKY-02` (SLURM local en `AlmaLinux-9`: `munge`, `slurmctld`/`slurmd`, `sbatch` + Apptainer `COMPLETED 0:0`, `scancel 0:15`, 2026-12-22) |
-| **Horas acumuladas** | **~190.5 h estimadas** *(166 h cerradas en Semana 10 + 21 h plan de `R3-XUB-003..006` + ~2 h `R3-ROCKY-01` cliente + ~1.5 h `R3-ROCKY-02` WSL)* |
-| **Semana actual** | **Semana 12 Día 3 listo para iniciar** — Días 1 y 2 cerrados (`R3-XUB-006`, `R3-ROCKY-01` parte cliente, `R3-ROCKY-02`). **`nf-core` Slack completado (2026-12-22)**. |
-| **Próximo ejercicio** | **Semana 12 Día 3:** `R3-NFCORE-01` (contribución Open Source PR a `nf-core`) |
+| **Horas acumuladas** | **~192 h estimadas** *(166 h cerradas en Semana 10 + 21 h plan de `R3-XUB-003..006` + ~2 h `R3-ROCKY-01` cliente + ~1.5 h `R3-ROCKY-02` WSL + ~1.5 h `R3-NFCORE-01` PR #14611)* |
+| **Semana actual** | **Semana 12 completada (en espera de merge de PR #14611)** — Días 1, 2 y 3 ejecutados (`R3-XUB-006`, `R3-ROCKY-01` cliente, `R3-ROCKY-02` SLURM local, `R3-NFCORE-01` PR `nf-core/modules#14611` abierto). |
+| **Próximo ejercicio** | **Semana 13:** `R3-ROCKY-03` (Nextflow con executor SLURM local) + seguimiento a revisión de `nf-core/modules#14611` |
 | **Sprint MVP actual** | Sprint 1 en curso: `MVP-006` cerrado (frontend `/tm` + t-test) → siguiente `MVP-009` |
 | **Vacantes aplicadas** | 0 (Apertura de canal de postulación activa) |
 
