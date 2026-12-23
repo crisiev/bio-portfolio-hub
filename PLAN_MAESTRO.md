@@ -690,11 +690,11 @@ Horas acumuladas: [actualizar aquí]
 | **Campo** | **Valor** |
 |-------|-------|
 | **Rango actual** | **III (Arquitecto de Flujos) 🛡️** *(Rango II Completo ✅)* |
-| **XP actual** | **2045 / 5345** *(conciliado por tabla de dificultad: R1 695 + R2 950 + R3 400)* |
-| **Último ejercicio cerrado** | `R3-XUB-006` (Apptainer: `.sif` desde `docker-daemon://` y perfil `apptainer` verificado con Nextflow, 2026-12-19). Semana 11 (`R3-XUB-003`, `004`, `005`) cerrada con registro retroactivo basado en commits `80f0940` y `2a83ee9` |
-| **Horas acumuladas** | **~189 h estimadas** *(166 h cerradas en Semana 10 + 21 h plan de `R3-XUB-003..006` + ~2 h `R3-ROCKY-01` parte cliente)* |
-| **Semana actual** | **Semana 12 Día 2 iniciando** — Día 1 cerrado (`R3-XUB-006` + `R3-ROCKY-01` parte cliente). **`nf-core` Slack completado (2026-12-22)**. Decisión 2026-12-22: no instalar Rocky; instalar SLURM local de un nodo en `AlmaLinux-9` WSL |
-| **Próximo ejercicio** | **Semana 12 Día 2:** `R3-ROCKY-02` (instalar SLURM en `AlmaLinux-9` WSL: `munge` + `slurmctld` + `slurmd`, `sbatch`, `squeue`, `sacct`) → **Día 3:** `R3-NFCORE-01` (PR en `nf-core`) |
+| **XP actual** | **2145 / 5345** *(conciliado por tabla de dificultad: R1 695 + R2 950 + R3 500)* |
+| **Último ejercicio cerrado** | `R3-ROCKY-02` (SLURM local en `AlmaLinux-9`: `munge`, `slurmctld`/`slurmd`, `sbatch` + Apptainer `COMPLETED 0:0`, `scancel 0:15`, 2026-12-22) |
+| **Horas acumuladas** | **~190.5 h estimadas** *(166 h cerradas en Semana 10 + 21 h plan de `R3-XUB-003..006` + ~2 h `R3-ROCKY-01` cliente + ~1.5 h `R3-ROCKY-02` WSL)* |
+| **Semana actual** | **Semana 12 Día 3 listo para iniciar** — Días 1 y 2 cerrados (`R3-XUB-006`, `R3-ROCKY-01` parte cliente, `R3-ROCKY-02`). **`nf-core` Slack completado (2026-12-22)**. |
+| **Próximo ejercicio** | **Semana 12 Día 3:** `R3-NFCORE-01` (contribución Open Source PR a `nf-core`) |
 | **Sprint MVP actual** | Sprint 1 en curso: `MVP-006` cerrado (frontend `/tm` + t-test) → siguiente `MVP-009` |
 | **Vacantes aplicadas** | 0 (Apertura de canal de postulación activa) |
 

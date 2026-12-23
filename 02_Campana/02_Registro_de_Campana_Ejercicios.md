@@ -8,10 +8,10 @@
 | Campo | Valor |
 |---|---|
 | Rango actual | III — Arquitecto de Flujos 🛡️ *(Rango II Completo ✅)* |
-| XP actual | 2045 / 5345 *(tabla de dificultad: R1 695 + R2 950 + R3 400)* |
-| Último ejercicio cerrado | `R3-XUB-006` — Apptainer para HPC (2026-12-19). Semana 11 (`R3-XUB-003`, `004`, `005`) conciliada retroactivamente desde commits `80f0940` y `2a83ee9` |
-| Próximo ejercicio | `R3-ROCKY-02` (instalar SLURM local en `AlmaLinux-9` WSL + `sbatch`); `nf-core` Slack completado (2026-12-22); `R3-ROCKY-01` parte servidor (`sshd`) opcional sin Rocky |
-| Siguiente bloque | Semana 12 Día 2 |
+| XP actual | 2145 / 5345 *(tabla de dificultad: R1 695 + R2 950 + R3 500)* |
+| Último ejercicio cerrado | `R3-ROCKY-02` — SLURM local en `AlmaLinux-9` WSL (`munge` + `slurmctld` + `slurmd` + `sbatch` + Apptainer + `scancel`, 2026-12-22) |
+| Próximo ejercicio | `R3-NFCORE-01` (contribución Open Source PR a `nf-core`); `R3-ROCKY-01` parte servidor (`sshd`) opcional sin Rocky |
+| Siguiente bloque | Semana 12 Día 3 |
 
 > El orden cronológico lo define el calendario del Plan Maestro, no la numeración del ticket. Por eso el primer ejercicio fue `R1-XUB-002`.
 
@@ -21,7 +21,7 @@
 |---|---:|---:|---|
 | I — Aprendiz de Terminal | 15 ejercicios + 1 jefe | 695 | **COMPLETO (695 / 695 XP)** ✅ |
 | II — Domador de Secuencias | 11 ejercicios + 1 jefe | 950 | **COMPLETO (950 / 950 XP)** ✅ |
-| III — Arquitecto de Flujos | 11 ejercicios + 1 jefe | 1100 | En curso (400 / 1100 XP) |
+| III — Arquitecto de Flujos | 11 ejercicios + 1 jefe | 1100 | En curso (500 / 1100 XP) |
 | IV — Guardián Cloud & Single-Cell Genomics | 10 ejercicios + 1 jefe | 1100 | Bloqueado hasta Rango III |
 | V — Cazador Multi-Ómico & El Dragón | 10 ejercicios + 1 jefe | 1500 | Bloqueado hasta Rango IV |
 | **Total** | **57 ejercicios + 5 jefes** | **5,345** | — |
@@ -64,8 +64,9 @@
 | `R3-XUB-004` | 2026-12-12 | 50 | Commit `2a83ee9`: `Dockerfile` sobre `mambaorg/micromamba:1.5.10` con `fastqc=0.12.1`, `multiqc=1.25` y `procps-ng`; imagen local `ngs-tools:1.0` | Fijar versión completa (ej. `1.25.2`) evita deriva silenciosa del parche. |
 | `R3-XUB-005` | 2026-12-12 | 50 | Commit `2a83ee9`: `conf/docker.config` (`-u $(id -u):$(id -g)`) y perfil `docker` en `nextflow.config` *(sin bitácora de ejecución con `-profile docker`)* | Correr como UID del usuario evita archivos propiedad de `root` en `work/` y `results/`. |
 | `R3-XUB-006` | 2026-12-19 | 50 | Commit `e15dc26` + `conf/apptainer.config` + `.sif` desde `docker-daemon://` (554 MB) + corrida `-profile apptainer` (4/4 tareas, `diff` idéntico `ctrl_1`) | Verificar siempre el `.sif` con `sha256sum`, no solo `ls`; un archivo puede quedar en 0 bytes. |
+| `R3-ROCKY-02` | 2026-12-22 | 100 | SLURM `22.05.11` local en `AlmaLinux-9`: `munge` (`Success (0)`), `sinfo` (`idle`), `srun` (`job 1`), `sbatch` + Apptainer (`job 2`, `COMPLETED`, `0:0`), `scancel 3` (`0:15`) | EPEL no creó el usuario `slurm`; `proctrack/linuxproc` evita fricción con `cgroup v2` en WSL. |
 
-**XP total actual:** 2045 / 5345  
-**Rango:** III — Arquitecto de Flujos 🛡️ (Rango I: 695/695 ✅ · Rango II: 950/950 ✅ · Rango III: 400/1100 en curso)
+**XP total actual:** 2145 / 5345  
+**Rango:** III — Arquitecto de Flujos 🛡️ (Rango I: 695/695 ✅ · Rango II: 950/950 ✅ · Rango III: 500/1100 en curso)
 
 Al cerrar cada ejercicio, actualiza esta fila, la sección **Estado Vivo** del Plan Maestro, la bitácora mensual y el commit quirúrgico correspondiente.
