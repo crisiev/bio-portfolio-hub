@@ -689,14 +689,14 @@ Horas acumuladas: [actualizar aquí]
 
 | **Campo** | **Valor** |
 |-------|-------|
-| **Rango actual** | **III (Arquitecto de Flujos) 🛡️** *(Rango II Completo ✅)* |
-| **XP actual** | **2145 / 5345** *(conciliado por tabla de dificultad: R1 695 + R2 950 + R3 500)* |
-| **Último ejercicio cerrado** | `R3-ROCKY-02` (SLURM local en `AlmaLinux-9`: `munge`, `slurmctld`/`slurmd`, `sbatch` + Apptainer `COMPLETED 0:0`, `scancel 0:15`, 2026-12-22) |
-| **Horas acumuladas** | **~192 h estimadas** *(166 h cerradas en Semana 10 + 21 h plan de `R3-XUB-003..006` + ~2 h `R3-ROCKY-01` cliente + ~1.5 h `R3-ROCKY-02` WSL + ~1.5 h `R3-NFCORE-01` PR #14611)* |
-| **Semana actual** | **Semana 12 completada (en espera de merge de PR #14611)** — Días 1, 2 y 3 ejecutados (`R3-XUB-006`, `R3-ROCKY-01` cliente, `R3-ROCKY-02` SLURM local, `R3-NFCORE-01` PR `nf-core/modules#14611` abierto). |
-| **Próximo ejercicio** | **Semana 13:** `R3-ROCKY-03` (Nextflow con executor SLURM local) + seguimiento a revisión de `nf-core/modules#14611` |
-| **Sprint MVP actual** | Sprint 1 en curso: `MVP-006` cerrado (frontend `/tm` + t-test) → siguiente `MVP-009` |
-| **Vacantes aplicadas** | 0 (Apertura de canal de postulación activa) |
+| **Rango actual** | **III (Arquitecto de Flujos) — Cierre técnico completado 🛡️** *(Rango III 1050/1100 XP al conciliar `R3-BOSS-01`; `R3-ROCKY-01` 50 XP opcional y PR #14611 abierto)* |
+| **XP actual** | **2445 / 5345 registrados (+250 XP `R3-BOSS-01` por conciliar → 2695 / 5345)** |
+| **Último ejercicio cerrado** | `R3-BOSS-01` (☠ El Cliente que Cambia de Idea — refactor PE + *fail-fast* en SLURM + Apptainer, commit WSL `5a22ba5`, pendiente `git push`) + **`MVP-009`** (Render `bio-stats-mvp` `live` en `https://bio-stats-mvp.onrender.com/landing`, 2026-12-25) |
+| **Horas acumuladas** | **~223 h estimadas** *(revisar conciliación exacta de Semanas 13–14 tras merge de cambios WSL/Windows)* |
+| **Semana actual** | **Semana 14 casi cerrada (Días 1–3 ejecutados salvo persistencia lista de espera `MVP-010` y `git push` WSL)** |
+| **Próximo ejercicio** | Conciliar `02_Registro_de_Campana_Ejercicios.md` + `git push` de `5a22ba5` (WSL) + persistencia `MVP-010` + seguimiento a `nf-core/modules#14611` → **Semana 15 (`R4-SCRNA-001` Scanpy Single-Cell QC)** |
+| **Sprint MVP actual** | Sprint 1: `MVP-006` ✅ · `MVP-009` ✅ (`bio-stats-mvp.onrender.com` `live`) · `MVP-011` ✅ (temprana 2026-08-12) · `MVP-010` pendiente de persistencia real de lista de espera |
+| **Vacantes aplicadas** | 0 (Listo para abrir canal de postulación junior internacional tras `git push` y actualización de CV) |
 
 ---
 

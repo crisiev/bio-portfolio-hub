@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **Sprint Actual:** `Sprint 1 — Primer valor visible (Semanas 10–14)`  
 > **Objetivo:** Conectar el frontend mínimo interactivo a la API FastAPI (`MVP-006`), completar pruebas/CI y desplegar en la nube (`MVP-009`).  
-> **Meta de validación:** Herramienta utilizable desde el navegador contra los endpoints reales (`/tm` y `/api/v1/stats/ttest`) y URL pública viva.
+> **Meta de validación:** Herramienta utilizable desde el navegador contra los endpoints reales (`/tm` y `/api/v1/stats/ttest`) y URL pública viva (`https://bio-stats-mvp.onrender.com/landing`).
 
 > [!NOTE]
 > El Sprint 0 cerró el 2026-08-12 (`MVP-001` a `MVP-005` + validación temprana `MVP-011`). `Proyectos/asistente-estadistica-tesis/` aloja actualmente el backend FastAPI activo (`/tm`, `/api/v1/stats/ttest` y `/landing`).
@@ -19,14 +19,14 @@
 ## 📋 1. Columnas del Tablero Kanban
 
 ### 📥 Backlog (Por hacer)
-- [x] `MVP-006` — Frontend mínimo interactivo: formulario que llama a la API FastAPI (`/tm` y/o `/api/v1/stats/ttest`) y renderiza el resultado (Semana 10 Día 3) (2026-12-11)
-- [ ] `MVP-009` — Despliegue cloud de la API + frontend con URL pública (Semana 14 Día 3)
-- [ ] `MVP-010` — Refinamiento de landing de conversión conectada a la app viva (Semana 14 Día 3)
+- [ ] `MVP-010` — Refinamiento de landing de conversión: `/landing` ya está viva con `/tm` y `t-test`, falta conectar persistencia real al formulario de lista de espera (hoy usa `alert()` cliente) (Semana 14 Día 3)
 
 ### 🔨 En Curso
 - [/] `INFRA-001` — Configurar WSL + Git SSH + Sincronización Multi-OS (Rocky Linux Main / AthenaOS / Xubuntu) para Portafolio Multivariado en GitHub.
 
 ### ✅ Hecho
+- [x] `MVP-009` — Despliegue cloud en Render Free Docker aislado (`bio-stats-mvp`, `srv-dcnf92vb9u1s73c0djr0`, deploy `dep-dcnf937b9u1s73c0dkfg`, commit `94de36c`, `autoDeploy: no`, `oregon`, `PORT=8000`). Verificado `200 OK` en `/`, `/landing`, `/tm` y `POST /api/v1/stats/ttest`: https://bio-stats-mvp.onrender.com/landing (2026-12-25)
+- [x] `MVP-006` — Frontend mínimo interactivo: formulario que llama a la API FastAPI (`/tm` y/o `/api/v1/stats/ttest`) y renderiza el resultado (Semana 10 Día 3) (2026-12-11)
 - [x] `MVP-011` *(registrado originalmente como `MVP-006` en bitácora 2026-08-12)* — Hablar con 3 usuarios potenciales / Validación de dolor y precio ($1.99/mes) (2026-08-12)
 - [x] `MVP-004` — Crear repo en GitHub con README serio (Vitrina Técnica) (2026-08-11)
 - [x] `MVP-005` — Landing de 1 página con formulario de lista de espera (Vitrina Comercial) (2026-08-11)

@@ -42,6 +42,19 @@ asistente-estadistica-tesis/
 
 ---
 
+## 🌐 Despliegue en Producción (Render Free)
+
+Servicio desplegado de forma aislada (`autoDeploy: off`, región `oregon`, runtime Docker, `PORT=8000`) desde la rama `main` (commit `94de36c`):
+
+- **Landing + Calculadoras interactivas:** https://bio-stats-mvp.onrender.com/landing
+- **Health Check (API):** https://bio-stats-mvp.onrender.com/
+- **Documentación OpenAPI (Swagger):** https://bio-stats-mvp.onrender.com/docs
+- **Endpoints activos:** `GET /tm?secuencia=ATGCATGC` · `POST /api/v1/stats/ttest`
+
+> **Notas operativas (plan Free):** El contenedor se duerme tras 15 min sin tráfico (*cold start* de ~30–60 s en la primera visita) y el disco es efímero (no usar archivos locales para persistir registros). El formulario de lista de espera en `/landing` es actualmente un *placeholder* cliente (`alert()`); pendiente conectar persistencia externa en `MVP-010`.
+
+---
+
 ## 💻 Despliegue Rápido (1-Click)
 
 Levanta el ecosistema completo en tu máquina local usando Docker sin preocuparte por dependencias o versiones de Python:
