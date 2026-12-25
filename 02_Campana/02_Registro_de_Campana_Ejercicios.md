@@ -8,10 +8,10 @@
 | Campo | Valor |
 |---|---|
 | Rango actual | III — Arquitecto de Flujos 🛡️ *(Rango II Completo ✅)* |
-| XP actual | 2145 / 5345 *(tabla de dificultad: R1 695 + R2 950 + R3 500)* |
-| Último ejercicio cerrado | `R3-ROCKY-02` — SLURM local en `AlmaLinux-9` WSL (`munge` + `slurmctld` + `slurmd` + `sbatch` + Apptainer + `scancel`, 2026-12-22) |
-| Próximo ejercicio | `R3-NFCORE-01` (contribución Open Source PR a `nf-core`); `R3-ROCKY-01` parte servidor (`sshd`) opcional sin Rocky |
-| Siguiente bloque | Semana 12 Día 3 |
+| XP actual | 2695 / 5345 *(tabla de dificultad: R1 695 + R2 950 + R3 1050)* |
+| Último ejercicio cerrado | `R3-BOSS-01` — ☠ El Cliente que Cambia de Idea (refactor *paired-end* + *fail-fast* en SLURM + Apptainer, commit `5a22ba5`, 2026-12-25) |
+| Próximo ejercicio | `R3-ROCKY-01` parte servidor (`sshd`, 50 XP opcional sin Rocky); `R3-NFCORE-01` PR #14611 en espera de review/merge; **Semana 15 (`R4-SCRNA-001`)** |
+| Siguiente bloque | Semana 15 Día 1 (pendiente persistencia real de lista de espera en `MVP-010`) |
 
 > El orden cronológico lo define el calendario del Plan Maestro, no la numeración del ticket. Por eso el primer ejercicio fue `R1-XUB-002`.
 
@@ -21,7 +21,7 @@
 |---|---:|---:|---|
 | I — Aprendiz de Terminal | 15 ejercicios + 1 jefe | 695 | **COMPLETO (695 / 695 XP)** ✅ |
 | II — Domador de Secuencias | 11 ejercicios + 1 jefe | 950 | **COMPLETO (950 / 950 XP)** ✅ |
-| III — Arquitecto de Flujos | 11 ejercicios + 1 jefe | 1100 | En curso (500 / 1100 XP) |
+| III — Arquitecto de Flujos | 11 ejercicios + 1 jefe | 1100 | En curso (1050 / 1100 XP) — falta `R3-ROCKY-01` opcional (50 XP) y merge de PR #14611 |
 | IV — Guardián Cloud & Single-Cell Genomics | 10 ejercicios + 1 jefe | 1100 | Bloqueado hasta Rango III |
 | V — Cazador Multi-Ómico & El Dragón | 10 ejercicios + 1 jefe | 1500 | Bloqueado hasta Rango IV |
 | **Total** | **57 ejercicios + 5 jefes** | **5,345** | — |
@@ -65,8 +65,12 @@
 | `R3-XUB-005` | 2026-12-12 | 50 | Commit `2a83ee9`: `conf/docker.config` (`-u $(id -u):$(id -g)`) y perfil `docker` en `nextflow.config` *(sin bitácora de ejecución con `-profile docker`)* | Correr como UID del usuario evita archivos propiedad de `root` en `work/` y `results/`. |
 | `R3-XUB-006` | 2026-12-19 | 50 | Commit `e15dc26` + `conf/apptainer.config` + `.sif` desde `docker-daemon://` (554 MB) + corrida `-profile apptainer` (4/4 tareas, `diff` idéntico `ctrl_1`) | Verificar siempre el `.sif` con `sha256sum`, no solo `ls`; un archivo puede quedar en 0 bytes. |
 | `R3-ROCKY-02` | 2026-12-22 | 100 | SLURM `22.05.11` local en `AlmaLinux-9`: `munge` (`Success (0)`), `sinfo` (`idle`), `srun` (`job 1`), `sbatch` + Apptainer (`job 2`, `COMPLETED`, `0:0`), `scancel 3` (`0:15`) | EPEL no creó el usuario `slurm`; `proctrack/linuxproc` evita fricción con `cgroup v2` en WSL. |
+| `R3-NFCORE-01` | 2026-12-24 | 100 | PR [`nf-core/modules#14611`](https://github.com/nf-core/modules/pull/14611) abierto (`+3 -8`, `size/s`), `nf-test` 4/4 `PASSED` (`apptainer`), `labeler` en verde *(en espera de review/merge)* | Reemplazar escrituras en `${moduleDir}/tests/` por `collectFile` mantiene limpio el árbol fuente. |
+| `R3-ROCKY-03` | 2026-12-24 | 100 | Commit `7647d16` (`conf/slurm.config` + `nextflow.config`); corrida `-profile slurm,apptainer` **4/4 `COMPLETED`** (`job IDs` 4–7), `report.html`/`timeline.html`/`trace.txt`, `-resume` **4/4 `cached`** | `Slurm accounting storage is disabled` en WSL; `-with-trace` garantiza telemetría real (`peak_rss`, `realtime`, I/O). |
+| `R3-ROCKY-04` | 2026-12-24 | 100 | Proyección real en Python desde `trace.txt`: 100 muestras `$0.0227` / 1,000 muestras `$0.2273` (`+20%` contingencia); calibración RAM `0.5 GB -> 0.25 GB` | En tareas ligeras la vCPU domina el costo; nunca cotizar por costo de nube sino por valor de negocio. |
+| `R3-BOSS-01` | 2026-12-25 | 250 | ☠ El Cliente que Cambia de Idea: commit `5a22ba5` (`main.nf` + `samplesheet_pe.csv` + `samplesheet_bad.csv`); fail-fast (0 jobs SLURM), SE retrocompatible `slurm (4)`, PE smoke test `slurm (2)` + `multiqc_report.html` (`4.6M`) | `tuple val(meta), path(reads)` absorbe *paired-end* sin tocar procesos; el cambio en `meta` invalida caché legítimamente y el alcance extra se re-cotiza. |
 
-**XP total actual:** 2145 / 5345  
-**Rango:** III — Arquitecto de Flujos 🛡️ (Rango I: 695/695 ✅ · Rango II: 950/950 ✅ · Rango III: 500/1100 en curso)
+**XP total actual:** 2695 / 5345  
+**Rango:** III — Arquitecto de Flujos 🛡️ (Rango I: 695/695 ✅ · Rango II: 950/950 ✅ · Rango III: 1050/1100 en curso)
 
 Al cerrar cada ejercicio, actualiza esta fila, la sección **Estado Vivo** del Plan Maestro, la bitácora mensual y el commit quirúrgico correspondiente.
