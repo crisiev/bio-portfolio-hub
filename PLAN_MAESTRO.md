@@ -689,14 +689,14 @@ Horas acumuladas: [actualizar aquí]
 
 | **Campo** | **Valor** |
 |-------|-------|
-| **Rango actual** | **III (Arquitecto de Flujos) — Cierre técnico completado 🛡️** *(Rango III 1050/1100 XP al conciliar `R3-BOSS-01`; `R3-ROCKY-01` 50 XP opcional y PR #14611 abierto)* |
-| **XP actual** | **2445 / 5345 registrados (+250 XP `R3-BOSS-01` por conciliar → 2695 / 5345)** |
-| **Último ejercicio cerrado** | `R3-BOSS-01` (☠ El Cliente que Cambia de Idea — refactor PE + *fail-fast* en SLURM + Apptainer, commit WSL `5a22ba5`, pendiente `git push`) + **`MVP-009`** (Render `bio-stats-mvp` `live` en `https://bio-stats-mvp.onrender.com/landing`, 2026-12-25) |
-| **Horas acumuladas** | **~223 h estimadas** *(revisar conciliación exacta de Semanas 13–14 tras merge de cambios WSL/Windows)* |
-| **Semana actual** | **Semana 14 casi cerrada (Días 1–3 ejecutados salvo persistencia lista de espera `MVP-010` y `git push` WSL)** |
-| **Próximo ejercicio** | Conciliar `02_Registro_de_Campana_Ejercicios.md` + `git push` de `5a22ba5` (WSL) + persistencia `MVP-010` + seguimiento a `nf-core/modules#14611` → **Semana 15 (`R4-SCRNA-001` Scanpy Single-Cell QC)** |
+| **Rango actual** | **III (Arquitecto de Flujos) — Cierre técnico completado 🛡️** *(Rango III 1050/1100 XP conciliado; `R3-ROCKY-01` 50 XP opcional y PR #14611 abierto)* |
+| **XP actual** | **2695 / 5345** *(tabla de dificultad: R1 695 + R2 950 + R3 1050)* |
+| **Último ejercicio cerrado** | `R3-BOSS-01` (☠ El Cliente que Cambia de Idea — refactor PE + *fail-fast* en SLURM + Apptainer, commit `5a22ba5` en `origin/main`) + **`MVP-009`** (Render `bio-stats-mvp` `live` en `https://bio-stats-mvp.onrender.com/landing`, 2026-12-25) |
+| **Horas acumuladas** | **~223 h estimadas** *(revisar ajuste fino de Semanas 13–14 si aplica)* |
+| **Semana actual** | **Semana 14 cerrada técnicamente y sincronizada (WSL + Windows + GitHub)** *(deuda opcional: persistencia lista de espera `MVP-010`)* |
+| **Próximo ejercicio** | Persistencia externa `MVP-010` (opcional) + seguimiento a `nf-core/modules#14611` → **Semana 15 (`R4-SCRNA-001` Scanpy Single-Cell QC)** |
 | **Sprint MVP actual** | Sprint 1: `MVP-006` ✅ · `MVP-009` ✅ (`bio-stats-mvp.onrender.com` `live`) · `MVP-011` ✅ (temprana 2026-08-12) · `MVP-010` pendiente de persistencia real de lista de espera |
-| **Vacantes aplicadas** | 0 (Listo para abrir canal de postulación junior internacional tras `git push` y actualización de CV) |
+| **Vacantes aplicadas** | 0 (Listo para abrir canal de postulación junior internacional y actualizar CV) |
 
 ---
 
